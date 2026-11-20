@@ -1,5 +1,7 @@
 # MultiAgent 当前代码与实验进度
 
+> **2026-11-19 独立实验线：56 帧 Frame-First 定位**：完成固定种子抽取的 200 条跨场景实验，每条最多输入 56 张时间排序 RGB 帧，逐 mention 首轮定位并对未定位/框外点重试。重试后 Point@100 F1=0.1622（91 TP），首轮为0.1319（74 TP）；同200条历史 Experiment 2 Qwen3-VL-8B 为0.2294（100 TP）。这项新方法未替换原 `run_v3` 或 HEAT_CROP。GT 仅用于选择可评价样本及冻结预测后的投影评分；Point@100 是点集合匹配指标，不代表 mention 身份正确。代码、协议、结果和限制见 [56帧实验报告](FRAME_FIRST_GROUNDING_56FRAMES_20261119_zh.md)，原始机器汇总保留在本地 `.local-sync/frame_first_grounding_200_20261119/summary.json`。
+
 > **当前 2D 实验请先读 [2026-11-16 进展与最佳方法](PROJECTED2D_PROGRESS_20261116_zh.md)**：HEAT_CROP 在旧 32 条上 Joint@100=0.2222；保留全图与局部 RGB，最新时间箱热图用于脚本选区，foveation 关闭；逐 mention 时序改动尚未与该配置合并验证。Scene 1 的 800 条只完成 API 输入/event JSON 重建，全量推理尚未启动。下文历史“最新”字样按其日期理解，不代表已经完成全量实验。
 
 > **2026-11-16 版本保存与实际断点**：当前更新保存到独立分支 `archive/multiagent-progress-20261116`，保留原 `main`/`edbf5e8`，11 月 9 日冻结源码/响应/评分也保存到 [仓库快照](../artifacts/projected2d_progress_20261109/README.md)。用户要求的 Scene 1 范围是 800 条：11 月 10 日已重建全部 API 输入及 event JSON，但全量面板/热图/推理尚未完成；4 条子集重跑不代表这项全量实验。恢复与版本选择请先读 [版本交接](REPOSITORY_SNAPSHOT_20261116_zh.md)。
