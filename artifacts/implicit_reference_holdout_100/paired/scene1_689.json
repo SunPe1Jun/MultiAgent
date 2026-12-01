@@ -1,0 +1,230 @@
+{
+  "event": "scene1_689",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "this person",
+        "span": [
+          4,
+          15
+        ],
+        "head": "person",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this person",
+        "kind": "unresolved_pronoun",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P09",
+        "point": [
+          0.4183392857142857,
+          0.44974107142857145
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P09",
+        "point": [
+          0.4183392857142857,
+          0.44974107142857145
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P09",
+        "point": [
+          0.4183392857142857,
+          0.44974107142857145
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P09",
+        "point": [
+          0.4183392857142857,
+          0.44974107142857145
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the cargo bay door",
+        "span": [
+          26,
+          44
+        ],
+        "head": "door",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the cargo bay door of that truck",
+        "kind": "modifier",
+        "action_role": "object being unlocked",
+        "landmark": "that truck"
+      },
+      "baseline": {
+        "panel_id": "P20",
+        "point": [
+          0.5520200892857143,
+          0.4858705357142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P13",
+        "point": [
+          0.5848214285714286,
+          0.48660714285714285
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P13",
+        "point": [
+          0.5848214285714286,
+          0.48660714285714285
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          0.5520200892857143,
+          0.4858705357142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "that truck",
+        "span": [
+          48,
+          58
+        ],
+        "head": "truck",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that truck",
+        "kind": "ordinary",
+        "action_role": "destination of the cargo bay door",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          0.55,
+          0.483
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P23",
+        "point": [
+          0.55,
+          0.483
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P23",
+        "point": [
+          0.55,
+          0.483
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P23",
+        "point": [
+          0.55,
+          0.483
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "this box",
+        "span": [
+          69,
+          77
+        ],
+        "head": "box",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this box",
+        "kind": "unresolved_pronoun",
+        "action_role": "object being positioned",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P30",
+        "point": [
+          0.6146316964285714,
+          0.46322991071428565
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P30",
+        "point": [
+          0.6146316964285714,
+          0.46322991071428565
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P30",
+        "point": [
+          0.6146316964285714,
+          0.46322991071428565
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P30",
+        "point": [
+          0.6146316964285714,
+          0.46322991071428565
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m4",
+        "text": "the cargo bay door",
+        "span": [
+          92,
+          110
+        ],
+        "head": "door",
+        "antecedent": "m1",
+        "role": "part",
+        "interpretation": "the cargo bay door",
+        "kind": "modifier",
+        "action_role": "object being closed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P39",
+        "point": [
+          0.505,
+          0.525
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P45",
+        "point": [
+          0.5044642857142857,
+          0.53125
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P45",
+        "point": [
+          0.5044642857142857,
+          0.53125
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P39",
+        "point": [
+          0.505,
+          0.525
+        ]
+      }
+    }
+  ]
+}

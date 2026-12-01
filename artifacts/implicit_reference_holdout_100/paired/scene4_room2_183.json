@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room2_183",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the vacuum cleaner handle",
+        "span": [
+          8,
+          33
+        ],
+        "head": "handle",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the vacuum cleaner handle",
+        "kind": "modifier",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P16",
+        "point": [
+          0.555,
+          0.444
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P16",
+        "point": [
+          0.5625,
+          0.33999999999999997
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P16",
+        "point": [
+          0.5625,
+          0.33999999999999997
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P16",
+        "point": [
+          0.555,
+          0.444
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "its alignment",
+        "span": [
+          49,
+          62
+        ],
+        "head": "alignment",
+        "antecedent": "m0",
+        "role": "part",
+        "interpretation": "the alignment of the vacuum cleaner handle",
+        "kind": "modifier",
+        "action_role": "object being straightened",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P33",
+        "point": [
+          0.5574107142857143,
+          0.4373303571428571
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P31",
+        "point": [
+          0.5848214285714286,
+          0.46875
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P31",
+        "point": [
+          0.5848214285714286,
+          0.46875
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          0.5574107142857143,
+          0.4373303571428571
+        ]
+      }
+    }
+  ]
+}

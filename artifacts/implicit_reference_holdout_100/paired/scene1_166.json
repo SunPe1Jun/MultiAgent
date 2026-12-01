@@ -1,0 +1,50 @@
+{
+  "event": "scene1_166",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "this box",
+        "span": [
+          8,
+          16
+        ],
+        "head": "box",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this box",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P29",
+        "point": [
+          0.47,
+          0.394
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          0.47,
+          0.394
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          0.47,
+          0.394
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P29",
+        "point": [
+          0.47,
+          0.394
+        ]
+      }
+    }
+  ]
+}

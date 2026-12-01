@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room4_114",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "a pillow",
+        "span": [
+          8,
+          16
+        ],
+        "head": "pillow",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "a pillow",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P08",
+        "point": [
+          0.494,
+          0.517
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P08",
+        "point": [
+          0.494,
+          0.517
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P08",
+        "point": [
+          0.494,
+          0.517
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P08",
+        "point": [
+          0.494,
+          0.517
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the bed",
+        "span": [
+          22,
+          29
+        ],
+        "head": "bed",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the bed",
+        "kind": "ordinary",
+        "action_role": "source of the pillow",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P15",
+        "point": [
+          0.48400000000000004,
+          0.4888
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P15",
+        "point": [
+          0.48400000000000004,
+          0.4888
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P15",
+        "point": [
+          0.48400000000000004,
+          0.4888
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P15",
+        "point": [
+          0.48400000000000004,
+          0.4888
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "it",
+        "span": [
+          40,
+          42
+        ],
+        "head": "pillow",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"a pillow\". the pillow",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.4,
+          0.505
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          0.488,
+          0.517
+        ],
+        "source": "antecedent",
+        "visual": 0.0534033328294754,
+        "gaze": 0.12486575543880463,
+        "asr": 0.034855791210764035,
+        "score": 0.09614419611066893,
+        "identity": 0.10669060051441193,
+        "action_role": 0.22270014882087708,
+        "action_score": 0.25782684114672805
+      },
+      "implicit_action_role": {
+        "panel_id": "P33",
+        "point": [
+          0.488,
+          0.517
+        ],
+        "source": "antecedent",
+        "visual": 0.042087726294994354,
+        "gaze": 0.11582991480827332,
+        "asr": 0.05012052977260242,
+        "score": 0.08519397845522106,
+        "identity": 0.09534946084022522,
+        "action_role": 0.24508501589298248,
+        "action_score": 0.2952055456655849
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          0.488,
+          0.517
+        ],
+        "source": "antecedent",
+        "visual": 0.042087726294994354,
+        "gaze": 0.11582991480827332,
+        "asr": 0.05012052977260242,
+        "score": 0.08519397845522106,
+        "identity": 0.09534946084022522,
+        "action_role": 0.24508501589298248,
+        "action_score": 0.2952055456655849
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "a dining chair",
+        "span": [
+          46,
+          60
+        ],
+        "head": "dining chair",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "a dining chair",
+        "kind": "ordinary",
+        "action_role": "destination of the pillow",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P35",
+        "point": [
+          0.54140625,
+          0.45159375
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P35",
+        "point": [
+          0.54140625,
+          0.45159375
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P35",
+        "point": [
+          0.54140625,
+          0.45159375
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P35",
+        "point": [
+          0.54140625,
+          0.45159375
+        ]
+      }
+    }
+  ]
+}

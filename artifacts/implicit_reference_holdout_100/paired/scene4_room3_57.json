@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room3_57",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the area",
+        "span": [
+          8,
+          16
+        ],
+        "head": "area",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the area near room3",
+        "kind": "ordinary",
+        "action_role": "region",
+        "landmark": "room3"
+      },
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          0.4707767857142857,
+          0.48401785714285717
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          0.4707767857142857,
+          0.48401785714285717
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          0.4707767857142857,
+          0.48401785714285717
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P24",
+        "point": [
+          0.4707767857142857,
+          0.48401785714285717
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "room3",
+        "span": [
+          22,
+          27
+        ],
+        "head": "room3",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "room3",
+        "kind": "ordinary",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P42",
+        "point": [
+          0.5767399999999999,
+          0.6214500000000001
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P42",
+        "point": [
+          0.5767399999999999,
+          0.6214500000000001
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P42",
+        "point": [
+          0.5767399999999999,
+          0.6214500000000001
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P42",
+        "point": [
+          0.5767399999999999,
+          0.6214500000000001
+        ]
+      }
+    }
+  ]
+}

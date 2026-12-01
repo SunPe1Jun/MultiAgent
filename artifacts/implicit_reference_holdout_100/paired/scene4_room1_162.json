@@ -1,0 +1,254 @@
+{
+  "event": "scene4_room1_162",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the cup",
+        "span": [
+          8,
+          15
+        ],
+        "head": "cup",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the cup",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          0.545,
+          0.444
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P04",
+        "point": [
+          0.545,
+          0.444
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P04",
+        "point": [
+          0.545,
+          0.444
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          0.545,
+          0.444
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the table",
+        "span": [
+          21,
+          30
+        ],
+        "head": "table",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the table",
+        "kind": "ordinary",
+        "action_role": "source of the cup",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.688,
+          0.525
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P14",
+        "point": [
+          0.688,
+          0.525
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P14",
+        "point": [
+          0.688,
+          0.525
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.688,
+          0.525
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "it",
+        "span": [
+          36,
+          38
+        ],
+        "head": "cup",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the cup\". the cup",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          0.5357678571428571,
+          0.38035714285714284
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          0.548,
+          0.433
+        ],
+        "source": "antecedent",
+        "visual": 0.13296423852443695,
+        "gaze": 0.6561778783798218,
+        "asr": 0.11352455257250912,
+        "score": 0.5849216270153033,
+        "identity": 0.6791787147521973,
+        "action_role": 0.531209409236908,
+        "action_score": 0.7159396453144281
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          0.548,
+          0.433
+        ],
+        "source": "antecedent",
+        "visual": 0.13296423852443695,
+        "gaze": 0.6561778783798218,
+        "asr": 0.11352455257250912,
+        "score": 0.5849216270153033,
+        "identity": 0.6791787147521973,
+        "action_role": 0.531209409236908,
+        "action_score": 0.7159396453144281
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          0.548,
+          0.433
+        ],
+        "source": "antecedent",
+        "visual": 0.13296423852443695,
+        "gaze": 0.6561778783798218,
+        "asr": 0.11352455257250912,
+        "score": 0.5849216270153033,
+        "identity": 0.6791787147521973,
+        "action_role": 0.531209409236908,
+        "action_score": 0.7159396453144281
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the cabinet",
+        "span": [
+          42,
+          53
+        ],
+        "head": "cabinet",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the cabinet",
+        "kind": "ordinary",
+        "action_role": "destination of the cup",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P22",
+        "point": [
+          0.5562522321428571,
+          0.4669665178571429
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P22",
+        "point": [
+          0.5562522321428571,
+          0.4669665178571429
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P22",
+        "point": [
+          0.5562522321428571,
+          0.4669665178571429
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P22",
+        "point": [
+          0.5562522321428571,
+          0.4669665178571429
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m4",
+        "text": "the cabinet top",
+        "span": [
+          64,
+          79
+        ],
+        "head": "cabinet top",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the cabinet top",
+        "kind": "ordinary",
+        "action_role": "surface being dusted",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P32",
+        "point": [
+          0.5643861607142857,
+          0.3743035714285714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P32",
+        "point": [
+          0.5643861607142857,
+          0.3743035714285714
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P32",
+        "point": [
+          0.5643861607142857,
+          0.3743035714285714
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P32",
+        "point": [
+          0.5643861607142857,
+          0.3743035714285714
+        ]
+      }
+    }
+  ]
+}

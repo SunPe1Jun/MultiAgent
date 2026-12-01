@@ -1,0 +1,209 @@
+{
+  "event": "scene1_699",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that forklift",
+        "span": [
+          35,
+          48
+        ],
+        "head": "forklift",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that forklift",
+        "kind": "ordinary",
+        "action_role": "object being steered",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          0.45,
+          0.525
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          0.45,
+          0.525
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          0.45,
+          0.525
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          0.45,
+          0.525
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "this forklift",
+        "span": [
+          54,
+          67
+        ],
+        "head": "forklift",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this forklift",
+        "kind": "ordinary",
+        "action_role": "reference point for positioning",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P33",
+        "point": [
+          0.4971830357142857,
+          0.49844866071428573
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P33",
+        "point": [
+          0.4971830357142857,
+          0.49844866071428573
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P33",
+        "point": [
+          0.4971830357142857,
+          0.49844866071428573
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          0.4971830357142857,
+          0.49844866071428573
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "it",
+        "span": [
+          78,
+          80
+        ],
+        "head": "forklift",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"that forklift\". the forklift",
+        "kind": "pronoun",
+        "action_role": "object being positioned",
+        "landmark": "the platform"
+      },
+      "baseline": {
+        "panel_id": "P37",
+        "point": [
+          0.416,
+          0.521
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P37",
+        "point": [
+          0.416,
+          0.521
+        ],
+        "source": "baseline",
+        "visual": 0.43782350420951843,
+        "gaze": 0.5505375862121582,
+        "asr": 0.14264878542206505,
+        "score": 0.8838561783258028,
+        "identity": 0.957912266254425,
+        "action_role": 0.622459352016449,
+        "action_score": 0.8321061741716005
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          0.267,
+          0.505
+        ],
+        "source": "antecedent",
+        "visual": 0.3486451506614685,
+        "gaze": 0.0,
+        "asr": 0.14552161214192566,
+        "score": -0.4649913463159541,
+        "identity": 0.957912266254425,
+        "action_role": 0.7057850360870361,
+        "action_score": 0.8513066482289617
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P37",
+        "point": [
+          0.416,
+          0.521
+        ],
+        "source": "baseline",
+        "visual": 0.43782350420951843,
+        "gaze": 0.5505375862121582,
+        "asr": 0.14264878542206505,
+        "score": 0.8838561783258028,
+        "identity": 0.957912266254425,
+        "action_role": 0.622459352016449,
+        "action_score": 0.8321061741716005
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the platform",
+        "span": [
+          88,
+          100
+        ],
+        "head": "platform",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the platform",
+        "kind": "ordinary",
+        "action_role": "destination for positioning",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P47",
+        "point": [
+          0.575,
+          0.5
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P47",
+        "point": [
+          0.575,
+          0.5
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P47",
+        "point": [
+          0.575,
+          0.5
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P47",
+        "point": [
+          0.575,
+          0.5
+        ]
+      }
+    }
+  ]
+}

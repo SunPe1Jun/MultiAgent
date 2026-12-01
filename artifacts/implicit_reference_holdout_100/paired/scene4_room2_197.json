@@ -1,0 +1,140 @@
+{
+  "event": "scene4_room2_197",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the tile floor",
+        "span": [
+          6,
+          20
+        ],
+        "head": "floor",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the tile floor",
+        "kind": "modifier",
+        "action_role": "object being cleaned",
+        "landmark": "the sink"
+      },
+      "baseline": {
+        "panel_id": "P10",
+        "point": [
+          0.5262008928571429,
+          0.5038950892857144
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P15",
+        "point": [
+          0.5401785714285714,
+          0.48660714285714285
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P15",
+        "point": [
+          0.5401785714285714,
+          0.48660714285714285
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P10",
+        "point": [
+          0.5262008928571429,
+          0.5038950892857144
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the sink",
+        "span": [
+          26,
+          34
+        ],
+        "head": "sink",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the sink",
+        "kind": "ordinary",
+        "action_role": "location of cleaning",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P27",
+        "point": [
+          0.555,
+          0.4
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P27",
+        "point": [
+          0.555,
+          0.4
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P27",
+        "point": [
+          0.555,
+          0.4
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P27",
+        "point": [
+          0.555,
+          0.4
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the brush",
+        "span": [
+          41,
+          50
+        ],
+        "head": "brush",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the brush",
+        "kind": "ordinary",
+        "action_role": "tool used for cleaning",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P43",
+        "point": [
+          0.555,
+          0.788
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P43",
+        "point": [
+          0.555,
+          0.788
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P43",
+        "point": [
+          0.555,
+          0.788
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P43",
+        "point": [
+          0.555,
+          0.788
+        ]
+      }
+    }
+  ]
+}

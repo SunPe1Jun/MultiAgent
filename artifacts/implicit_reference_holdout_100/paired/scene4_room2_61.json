@@ -1,0 +1,164 @@
+{
+  "event": "scene4_room2_61",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the mop",
+        "span": [
+          8,
+          15
+        ],
+        "head": "mop",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the mop",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P03",
+        "point": [
+          0.5822499999999999,
+          0.457325
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P03",
+        "point": [
+          0.5822499999999999,
+          0.457325
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P03",
+        "point": [
+          0.5822499999999999,
+          0.457325
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P03",
+        "point": [
+          0.5822499999999999,
+          0.457325
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          25,
+          27
+        ],
+        "head": "mop",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the mop\". the mop",
+        "kind": "pronoun",
+        "action_role": "object being leaned",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P26",
+        "point": [
+          0.47611160714285716,
+          0.4612410714285714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P06",
+        "point": [
+          0.585,
+          0.448
+        ],
+        "source": "antecedent",
+        "visual": 0.08509904146194458,
+        "gaze": 0.6559855341911316,
+        "asr": -0.02146141083125414,
+        "score": 0.40201192156499965,
+        "identity": 0.5,
+        "action_role": 0.3208213150501251,
+        "action_score": 0.34234880020063163
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          0.735,
+          0.43
+        ],
+        "source": "antecedent",
+        "visual": 0.10669060051441193,
+        "gaze": 0.00018166816153097898,
+        "asr": 0.009814092189326705,
+        "score": -0.8092679891430988,
+        "identity": 0.5926666259765625,
+        "action_role": 0.4073334336280823,
+        "action_score": 0.417147525817409
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P06",
+        "point": [
+          0.585,
+          0.448
+        ],
+        "source": "antecedent",
+        "visual": 0.08509904146194458,
+        "gaze": 0.6559855341911316,
+        "asr": -0.02146141083125414,
+        "score": 0.40201192156499965,
+        "identity": 0.5,
+        "action_role": 0.3208213150501251,
+        "action_score": 0.34234880020063163
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the wall",
+        "span": [
+          43,
+          51
+        ],
+        "head": "wall",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the wall",
+        "kind": "ordinary",
+        "action_role": "destination of leaning",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P34",
+        "point": [
+          0.42651785714285717,
+          0.4842410714285714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P34",
+        "point": [
+          0.42651785714285717,
+          0.4842410714285714
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P34",
+        "point": [
+          0.42651785714285717,
+          0.4842410714285714
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P34",
+        "point": [
+          0.42651785714285717,
+          0.4842410714285714
+        ]
+      }
+    }
+  ]
+}

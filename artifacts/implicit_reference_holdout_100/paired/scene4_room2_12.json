@@ -1,0 +1,50 @@
+{
+  "event": "scene4_room2_12",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the washing machine door",
+        "span": [
+          6,
+          30
+        ],
+        "head": "door",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the washing machine door",
+        "kind": "ordinary",
+        "action_role": "object being closed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P15",
+        "point": [
+          0.548,
+          0.468
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P15",
+        "point": [
+          0.548,
+          0.468
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P15",
+        "point": [
+          0.548,
+          0.468
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P15",
+        "point": [
+          0.548,
+          0.468
+        ]
+      }
+    }
+  ]
+}

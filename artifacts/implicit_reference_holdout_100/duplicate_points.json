@@ -1,0 +1,602 @@
+{
+  "scene1_124": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_699": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_139": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_529": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_4": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_162": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_61": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_177": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_63": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_100": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_34": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_114": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_5": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_598": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_37": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_485": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_73": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_102": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_86": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_183": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_68": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_179": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_92": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_186": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_3": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_714": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_7": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_568": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_98": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_101": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_4": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_138": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_33": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_121": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_86": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_113": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_223": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_550": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_359": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_601": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_28": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_126": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_45": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_176": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_57": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_176": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_78": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_177": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_92": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_417": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_339": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_624": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_88": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_188": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_43": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_197": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_48": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_178": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_16": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_192": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_246": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_689": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_125": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_549": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_52": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_105": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_18": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_178": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_65": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_155": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_49": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_154": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_29": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_619": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_133": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_584": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_0": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_186": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_12": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_169": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_36": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_149": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_35": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_151": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_10": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_495": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_156": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_722": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_83": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room1_136": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_26": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room2_112": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_22": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room3_146": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_84": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene4_room4_171": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_166": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene1_611": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_214": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  },
+  "scene2_634": {
+    "baseline": [],
+    "implicit_previous": [],
+    "implicit_action_role": [],
+    "action_role_original_gaze": []
+  }
+}

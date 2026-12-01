@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room4_84",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that person",
+        "span": [
+          5,
+          16
+        ],
+        "head": "person",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that person",
+        "kind": "unresolved_pronoun",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.5246000000000001,
+          0.46959999999999996
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P17",
+        "point": [
+          0.5246000000000001,
+          0.46959999999999996
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P17",
+        "point": [
+          0.5246000000000001,
+          0.46959999999999996
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P17",
+        "point": [
+          0.5246000000000001,
+          0.46959999999999996
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the bedside lamp",
+        "span": [
+          27,
+          43
+        ],
+        "head": "lamp",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the bedside lamp",
+        "kind": "modifier",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          0.5302098214285714,
+          0.46273437500000003
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P13",
+        "point": [
+          0.5580357142857143,
+          0.46875
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P13",
+        "point": [
+          0.5580357142857143,
+          0.46875
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P23",
+        "point": [
+          0.5302098214285714,
+          0.46273437500000003
+        ]
+      }
+    }
+  ]
+}

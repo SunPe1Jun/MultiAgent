@@ -1,0 +1,140 @@
+{
+  "event": "scene1_417",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that helicopter",
+        "span": [
+          5,
+          20
+        ],
+        "head": "helicopter",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that helicopter",
+        "kind": "ordinary",
+        "action_role": "object being landed",
+        "landmark": "the platform"
+      },
+      "baseline": {
+        "panel_id": "P12",
+        "point": [
+          0.5948660714285714,
+          0.45866964285714285
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P12",
+        "point": [
+          0.5948660714285714,
+          0.45866964285714285
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          0.5948660714285714,
+          0.45866964285714285
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P12",
+        "point": [
+          0.5948660714285714,
+          0.45866964285714285
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the platform",
+        "span": [
+          28,
+          40
+        ],
+        "head": "platform",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the platform",
+        "kind": "ordinary",
+        "action_role": "destination of landing",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P26",
+        "point": [
+          0.475,
+          0.458
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P26",
+        "point": [
+          0.475,
+          0.458
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P26",
+        "point": [
+          0.475,
+          0.458
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P26",
+        "point": [
+          0.475,
+          0.458
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "this cargo",
+        "span": [
+          49,
+          59
+        ],
+        "head": "cargo",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this cargo",
+        "kind": "ordinary",
+        "action_role": "object being unloaded",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P40",
+        "point": [
+          0.481,
+          0.458
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P40",
+        "point": [
+          0.481,
+          0.458
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P40",
+        "point": [
+          0.481,
+          0.458
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P40",
+        "point": [
+          0.481,
+          0.458
+        ]
+      }
+    }
+  ]
+}

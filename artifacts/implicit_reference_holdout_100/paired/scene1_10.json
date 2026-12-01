@@ -1,0 +1,50 @@
+{
+  "event": "scene1_10",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that cargo",
+        "span": [
+          5,
+          15
+        ],
+        "head": "cargo",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that cargo",
+        "kind": "ordinary",
+        "action_role": "object being moved",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P16",
+        "point": [
+          0.18,
+          0.494
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P16",
+        "point": [
+          0.18,
+          0.494
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P16",
+        "point": [
+          0.18,
+          0.494
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P16",
+        "point": [
+          0.18,
+          0.494
+        ]
+      }
+    }
+  ]
+}

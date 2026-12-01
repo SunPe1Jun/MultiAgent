@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room1_188",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the curtain",
+        "span": [
+          7,
+          18
+        ],
+        "head": "curtain",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the curtain near the sofa",
+        "kind": "ordinary",
+        "action_role": "object being adjusted",
+        "landmark": "the sofa"
+      },
+      "baseline": {
+        "panel_id": "P03",
+        "point": [
+          0.5645982142857143,
+          0.4373303571428571
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P03",
+        "point": [
+          0.5645982142857143,
+          0.4373303571428571
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P03",
+        "point": [
+          0.5645982142857143,
+          0.4373303571428571
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P03",
+        "point": [
+          0.5645982142857143,
+          0.4373303571428571
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the sofa",
+        "span": [
+          24,
+          32
+        ],
+        "head": "sofa",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the sofa",
+        "kind": "ordinary",
+        "action_role": "location of the curtain",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P16",
+        "point": [
+          0.59671875,
+          0.4065044642857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P16",
+        "point": [
+          0.59671875,
+          0.4065044642857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P16",
+        "point": [
+          0.59671875,
+          0.4065044642857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P16",
+        "point": [
+          0.59671875,
+          0.4065044642857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the table",
+        "span": [
+          39,
+          48
+        ],
+        "head": "table",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the table",
+        "kind": "ordinary",
+        "action_role": "object being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P31",
+        "point": [
+          0.589282,
+          0.44674400000000003
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P31",
+        "point": [
+          0.589282,
+          0.44674400000000003
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P31",
+        "point": [
+          0.589282,
+          0.44674400000000003
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P31",
+        "point": [
+          0.589282,
+          0.44674400000000003
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the curtain",
+        "span": [
+          60,
+          71
+        ],
+        "head": "curtain",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the curtain\". the curtain",
+        "kind": "pronoun",
+        "action_role": "object being closed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P43",
+        "point": [
+          0.884,
+          0.421
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P40",
+        "point": [
+          0.581,
+          0.42
+        ],
+        "source": "antecedent",
+        "visual": 0.3775406777858734,
+        "gaze": 0.8974263668060303,
+        "asr": 0.14907210514480315,
+        "score": 0.9275836241353387,
+        "identity": 0.8354835510253906,
+        "action_role": 0.7057850360870361,
+        "action_score": 0.9920311153196412
+      },
+      "implicit_action_role": {
+        "panel_id": "P40",
+        "point": [
+          0.581,
+          0.42
+        ],
+        "source": "antecedent",
+        "visual": 0.3775406777858734,
+        "gaze": 0.8974263668060303,
+        "asr": 0.14907210514480315,
+        "score": 0.9275836241353387,
+        "identity": 0.8354835510253906,
+        "action_role": 0.7057850360870361,
+        "action_score": 0.9920311153196412
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P40",
+        "point": [
+          0.581,
+          0.42
+        ],
+        "source": "antecedent",
+        "visual": 0.3775406777858734,
+        "gaze": 0.8974263668060303,
+        "asr": 0.14907210514480315,
+        "score": 0.9275836241353387,
+        "identity": 0.8354835510253906,
+        "action_role": 0.7057850360870361,
+        "action_score": 0.9920311153196412
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "event": "scene1_611",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the rear cover",
+        "span": [
+          5,
+          19
+        ],
+        "head": "cover",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the rear cover of the forklift",
+        "kind": "modifier",
+        "action_role": "object being opened",
+        "landmark": "this forklift"
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.5079642857142856,
+          0.43188392857142854
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P17",
+        "point": [
+          0.2065,
+          0.395
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P17",
+        "point": [
+          0.2065,
+          0.395
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P17",
+        "point": [
+          0.5079642857142856,
+          0.43188392857142854
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "this forklift",
+        "span": [
+          23,
+          36
+        ],
+        "head": "forklift",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this forklift",
+        "kind": "ordinary",
+        "action_role": "object being acted upon",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P01",
+        "point": [
+          0.214,
+          0.5
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P01",
+        "point": [
+          0.214,
+          0.5
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P01",
+        "point": [
+          0.214,
+          0.5
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P01",
+        "point": [
+          0.214,
+          0.5
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "this cargo",
+        "span": [
+          45,
+          55
+        ],
+        "head": "cargo",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this cargo",
+        "kind": "ordinary",
+        "action_role": "object being unloaded",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.5079642857142856,
+          0.4408125
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.5079642857142856,
+          0.4408125
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.5079642857142856,
+          0.4408125
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.5079642857142856,
+          0.4408125
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "event": "scene2_584",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "computer",
+        "span": [
+          11,
+          19
+        ],
+        "head": "computer",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the computer",
+        "kind": "ordinary",
+        "action_role": "object being checked",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P06",
+        "point": [
+          0.45753571428571427,
+          0.3849732142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P06",
+        "point": [
+          0.45753571428571427,
+          0.3849732142857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P06",
+        "point": [
+          0.45753571428571427,
+          0.3849732142857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P06",
+        "point": [
+          0.45753571428571427,
+          0.3849732142857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "display issues",
+        "span": [
+          24,
+          38
+        ],
+        "head": "display issues",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "display issues on the computer",
+        "kind": "ordinary",
+        "action_role": "issue being checked",
+        "landmark": "computer"
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.44100446428571427,
+          0.4949107142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P14",
+        "point": [
+          0.44100446428571427,
+          0.4949107142857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P14",
+        "point": [
+          0.44100446428571427,
+          0.4949107142857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.44100446428571427,
+          0.4949107142857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "file",
+        "span": [
+          57,
+          61
+        ],
+        "head": "file",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the file",
+        "kind": "ordinary",
+        "action_role": "object being verified",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P29",
+        "point": [
+          0.486,
+          0.45699999999999996
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          0.486,
+          0.45699999999999996
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          0.486,
+          0.45699999999999996
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P29",
+        "point": [
+          0.486,
+          0.45699999999999996
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "its label",
+        "span": [
+          66,
+          75
+        ],
+        "head": "label",
+        "antecedent": "m2",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"file\". the label of the file",
+        "kind": "modifier",
+        "action_role": "label being verified",
+        "landmark": "file"
+      },
+      "baseline": {
+        "panel_id": "P45",
+        "point": [
+          0.49828125,
+          0.48031250000000003
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P49",
+        "point": [
+          0.404,
+          0.726
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P49",
+        "point": [
+          0.404,
+          0.726
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P45",
+        "point": [
+          0.49828125,
+          0.48031250000000003
+        ]
+      }
+    }
+  ]
+}

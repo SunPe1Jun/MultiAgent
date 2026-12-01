@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room1_98",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the cup",
+        "span": [
+          8,
+          15
+        ],
+        "head": "cup",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the cup",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          0.5814,
+          0.44715999999999995
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P04",
+        "point": [
+          0.5814,
+          0.44715999999999995
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P04",
+        "point": [
+          0.5814,
+          0.44715999999999995
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          0.5814,
+          0.44715999999999995
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the table",
+        "span": [
+          19,
+          28
+        ],
+        "head": "table",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the table",
+        "kind": "ordinary",
+        "action_role": "location from which the cup is picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P05",
+        "point": [
+          0.5802,
+          0.44550000000000006
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P05",
+        "point": [
+          0.5802,
+          0.44550000000000006
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P05",
+        "point": [
+          0.5802,
+          0.44550000000000006
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P05",
+        "point": [
+          0.5802,
+          0.44550000000000006
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "it",
+        "span": [
+          39,
+          41
+        ],
+        "head": "cup",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the cup\". the cup",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          0.58,
+          0.44
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P04",
+        "point": [
+          0.575,
+          0.44
+        ],
+        "source": "antecedent",
+        "visual": 0.18242551386356354,
+        "gaze": 0.9638863205909729,
+        "asr": -0.026875640897885467,
+        "score": 0.570793822226995,
+        "identity": 0.7549149990081787,
+        "action_role": 0.5,
+        "action_score": 0.5786101491759862
+      },
+      "implicit_action_role": {
+        "panel_id": "P04",
+        "point": [
+          0.58,
+          0.44
+        ],
+        "source": "baseline",
+        "visual": 0.18242551386356354,
+        "gaze": 0.9502818584442139,
+        "asr": -0.026875640897885467,
+        "score": 0.5679538437967759,
+        "identity": 0.7549149990081787,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6519921273056446
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          0.58,
+          0.44
+        ],
+        "source": "baseline",
+        "visual": 0.18242551386356354,
+        "gaze": 0.9502818584442139,
+        "asr": -0.026875640897885467,
+        "score": 0.5679538437967759,
+        "identity": 0.7549149990081787,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6519921273056446
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the sofa",
+        "span": [
+          47,
+          55
+        ],
+        "head": "sofa",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "near the sofa",
+        "kind": "ordinary",
+        "action_role": "destination where the cup is placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P38",
+        "point": [
+          0.8400000000000001,
+          0.7965
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P38",
+        "point": [
+          0.8400000000000001,
+          0.7965
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          0.8400000000000001,
+          0.7965
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P38",
+        "point": [
+          0.8400000000000001,
+          0.7965
+        ]
+      }
+    }
+  ]
+}

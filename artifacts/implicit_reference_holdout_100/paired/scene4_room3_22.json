@@ -1,0 +1,146 @@
+{
+  "event": "scene4_room3_22",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "a book",
+        "span": [
+          5,
+          11
+        ],
+        "head": "book",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "a book",
+        "kind": "ordinary",
+        "action_role": "object being moved",
+        "landmark": "the shelf"
+      },
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          0.405,
+          0.48
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          0.405,
+          0.48
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          0.405,
+          0.48
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          0.405,
+          0.48
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the center",
+        "span": [
+          22,
+          32
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the center of the shelf",
+        "kind": "destination",
+        "action_role": "destination of movement",
+        "landmark": "the shelf"
+      },
+      "baseline": {
+        "panel_id": "P26",
+        "point": [
+          0.4921517857142857,
+          0.4998303571428571
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          0.4955357142857143,
+          0.5133928571428571
+        ],
+        "time": 0.22254253516256703,
+        "visual": 0.5926666259765625,
+        "peak": 0.03203280942544941
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          0.4955357142857143,
+          0.5133928571428571
+        ],
+        "time": 0.22254253516256703,
+        "visual": 0.5926666259765625,
+        "peak": 0.03203280942544941
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P26",
+        "point": [
+          0.4921517857142857,
+          0.4998303571428571
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the shelf",
+        "span": [
+          36,
+          45
+        ],
+        "head": "shelf",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the shelf",
+        "kind": "ordinary",
+        "action_role": "region of movement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P39",
+        "point": [
+          0.42798660714285713,
+          0.50834375
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P39",
+        "point": [
+          0.42798660714285713,
+          0.50834375
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P39",
+        "point": [
+          0.42798660714285713,
+          0.50834375
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P39",
+        "point": [
+          0.42798660714285713,
+          0.50834375
+        ]
+      }
+    }
+  ]
+}

@@ -6,7 +6,6 @@ import re
 import statistics
 
 from MultiAgent.camera_geometry import project_world
-from tools.probe_dense_video_panels import SOURCE, load, study
 from tools.run_synced_panel_grounding import DEFAULT, DENSE
 
 
@@ -27,6 +26,7 @@ def identity(mentions, labels):
 
 
 def audit(out=DEFAULT):
+    from tools.probe_dense_video_panels import SOURCE, load, study
     events = load(out / 'observations.json')
     gt = defaultdict(dict)
     for r in study.read_csv(DENSE / 'evaluation/common_projected_manifest.csv'):

@@ -1,0 +1,164 @@
+{
+  "event": "scene4_room2_178",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the washing machine door",
+        "span": [
+          5,
+          29
+        ],
+        "head": "door",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the washing machine door",
+        "kind": "modifier",
+        "action_role": "object being opened",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.525,
+          0.43
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P01",
+        "point": [
+          0.07,
+          0.309
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P01",
+        "point": [
+          0.07,
+          0.309
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.525,
+          0.43
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the seal",
+        "span": [
+          39,
+          47
+        ],
+        "head": "seal",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the seal",
+        "kind": "ordinary",
+        "action_role": "object being inspected",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P16",
+        "point": [
+          0.534,
+          0.42
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P16",
+        "point": [
+          0.534,
+          0.42
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P16",
+        "point": [
+          0.534,
+          0.42
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P16",
+        "point": [
+          0.534,
+          0.42
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the seal",
+        "span": [
+          58,
+          66
+        ],
+        "head": "seal",
+        "antecedent": "m1",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the seal\". the seal",
+        "kind": "pronoun",
+        "action_role": "object being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P37",
+        "point": [
+          0.5530424107142857,
+          0.4207991071428571
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P37",
+        "point": [
+          0.5530424107142857,
+          0.4207991071428571
+        ],
+        "source": "baseline",
+        "visual": 0.4687906503677368,
+        "gaze": 0.9680445790290833,
+        "asr": 0.15533787439167765,
+        "score": 1.0402325388445728,
+        "identity": 0.8807970285415649,
+        "action_role": 0.7310585379600525,
+        "action_score": 1.0413889698692176
+      },
+      "implicit_action_role": {
+        "panel_id": "P37",
+        "point": [
+          0.5530424107142857,
+          0.4207991071428571
+        ],
+        "source": "baseline",
+        "visual": 0.4687906503677368,
+        "gaze": 0.9680445790290833,
+        "asr": 0.15533787439167765,
+        "score": 1.0402325388445728,
+        "identity": 0.8807970285415649,
+        "action_role": 0.7310585379600525,
+        "action_score": 1.0413889698692176
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P37",
+        "point": [
+          0.5530424107142857,
+          0.4207991071428571
+        ],
+        "source": "baseline",
+        "visual": 0.4687906503677368,
+        "gaze": 0.9680445790290833,
+        "asr": 0.15533787439167765,
+        "score": 1.0402325388445728,
+        "identity": 0.8807970285415649,
+        "action_role": 0.7310585379600525,
+        "action_score": 1.0413889698692176
+      }
+    }
+  ]
+}

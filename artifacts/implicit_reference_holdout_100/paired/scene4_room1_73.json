@@ -1,0 +1,164 @@
+{
+  "event": "scene4_room1_73",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the cup",
+        "span": [
+          8,
+          15
+        ],
+        "head": "cup",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the cup",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P05",
+        "point": [
+          0.58,
+          0.404
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P05",
+        "point": [
+          0.58,
+          0.404
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P05",
+        "point": [
+          0.58,
+          0.404
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P05",
+        "point": [
+          0.58,
+          0.404
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          25,
+          27
+        ],
+        "head": "cup",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the cup\". the cup",
+        "kind": "pronoun",
+        "action_role": "object being moved",
+        "landmark": "the lamp"
+      },
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          0.6025245535714285,
+          0.4877790178571429
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P10",
+        "point": [
+          0.575,
+          0.394
+        ],
+        "source": "antecedent",
+        "visual": 0.10669060051441193,
+        "gaze": 0.8448203206062317,
+        "asr": -0.0123296852597795,
+        "score": 0.48326419614701277,
+        "identity": 0.7310585379600525,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6517160827123929
+      },
+      "implicit_action_role": {
+        "panel_id": "P10",
+        "point": [
+          0.575,
+          0.394
+        ],
+        "source": "antecedent",
+        "visual": 0.10669060051441193,
+        "gaze": 0.8448203206062317,
+        "asr": -0.0123296852597795,
+        "score": 0.48326419614701277,
+        "identity": 0.7310585379600525,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6517160827123929
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P10",
+        "point": [
+          0.575,
+          0.394
+        ],
+        "source": "antecedent",
+        "visual": 0.10669060051441193,
+        "gaze": 0.8448203206062317,
+        "asr": -0.0123296852597795,
+        "score": 0.48326419614701277,
+        "identity": 0.7310585379600525,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6517160827123929
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the lamp",
+        "span": [
+          38,
+          46
+        ],
+        "head": "lamp",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the lamp",
+        "kind": "ordinary",
+        "action_role": "destination of movement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          0.5967745535714286,
+          0.48957589285714287
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          0.5967745535714286,
+          0.48957589285714287
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          0.5967745535714286,
+          0.48957589285714287
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P24",
+        "point": [
+          0.5967745535714286,
+          0.48957589285714287
+        ]
+      }
+    }
+  ]
+}

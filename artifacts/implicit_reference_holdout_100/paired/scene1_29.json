@@ -1,0 +1,50 @@
+{
+  "event": "scene1_29",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "this cargo",
+        "span": [
+          6,
+          16
+        ],
+        "head": "cargo",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this cargo",
+        "kind": "unresolved_pronoun",
+        "action_role": "object being placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P22",
+        "point": [
+          0.47296499999999997,
+          0.420616
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P22",
+        "point": [
+          0.47296499999999997,
+          0.420616
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P22",
+        "point": [
+          0.47296499999999997,
+          0.420616
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P22",
+        "point": [
+          0.47296499999999997,
+          0.420616
+        ]
+      }
+    }
+  ]
+}

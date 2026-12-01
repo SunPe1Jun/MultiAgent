@@ -13,7 +13,13 @@ from PIL import Image
 
 from MultiAgent.camera_geometry import project_world
 from MultiAgent.telemetry import load_telemetry
-from tools.probe_dense_video_panels import LANGUAGE, PRIOR, SIZE, load, study, video_inputs
+from tools import iterate_original2d_visual as study
+
+SIZE = 448
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
 
 DENSE = study.ROOT / '.local-sync/dense_video56_all32_20261118'
 DEFAULT = study.ROOT / '.local-sync/synced_panel_grounding_20261118'
@@ -36,6 +42,7 @@ def cue(builder, raw, tracked, camera):
 
 
 def prepare(out):
+    from tools.probe_dense_video_panels import LANGUAGE, PRIOR
     prior = {e['id']: e for e in load(PRIOR)['events']}
     language = {e['id']: e for e in load(LANGUAGE)['events']}
     builder = study.load_module('synced_panel_builder', study.TRI / 'exam2/build_2d_eval_manifest.py')
@@ -125,8 +132,23 @@ def point_response(raw, mention):
     return ('abstained_point' if null_output else 'invalid_point'), None, None
 
 
-def response(runner, qwen, out, panels, prompt, movie):
-    key = hashlib.sha256(json.dumps([SYSTEM, prompt, movie, [p['rgb_sha256'] for p in panels]]).encode()).hexdigest()
+def generation_limits(model,max_new_tokens):
+    if max_new_tokens is not None:
+        return {'max_new_tokens':max_new_tokens}
+    if model.generation_config.eos_token_id is None:
+        raise ValueError('Model EOS token is required for generation without a per-response token limit')
+    # Use the model's context capacity in place of the generic 20-token default.
+    return {'max_new_tokens':None,'max_length':model.config.get_text_config().max_position_embeddings}
+
+
+def response(runner, qwen, out, panels, prompt, movie, max_new_tokens=None, *, stop_at_eos=False,
+             stopping_criteria=None):
+    request = [SYSTEM, prompt, movie, [p['rgb_sha256'] for p in panels]]
+    if stop_at_eos:
+        request.append('model_eos')
+    elif max_new_tokens is not None:
+        request.append(max_new_tokens)
+    key = hashlib.sha256(json.dumps(request).encode()).hexdigest()
     path = out / 'calls' / (key + '.json')
     if path.exists():
         return load(path)['raw'], key
@@ -138,7 +160,14 @@ def response(runner, qwen, out, panels, prompt, movie):
             assert im.size == (SIZE, SIZE)
             images.append(im.convert('RGB'))
     if movie:
-        batch = video_inputs(runner, None, qwen, images, panels, prompt, system_prompt=SYSTEM)
+        try:
+            from tools.probe_dense_video_panels import video_inputs
+        except ModuleNotFoundError as exc:
+            if exc.name != 'tools.probe_dense_video_panels':
+                raise
+            batch = frame_first_video(runner, qwen, images, panels, prompt)
+        else:
+            batch = video_inputs(runner, None, qwen, images, panels, prompt, system_prompt=SYSTEM)
     else:
         messages = qwen.build_messages(SYSTEM, prompt, 'image')
         chat = runner.processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
@@ -147,13 +176,38 @@ def response(runner, qwen, out, panels, prompt, movie):
     for im in images:
         im.close()
     batch = qwen.move_batch_to_device(batch, runner.device)
+    token_limit = None if stop_at_eos else (max_new_tokens if max_new_tokens is not None else (196 if movie else 80))
+    options = generation_limits(runner.model,token_limit)
+    if stopping_criteria is not None:
+        options['stopping_criteria'] = stopping_criteria
     with runner.runtime.torch.inference_mode():
-        generated = runner.model.generate(**batch, do_sample=False, use_cache=True, max_new_tokens=196 if movie else 80)
+        generated = runner.model.generate(**batch, do_sample=False, use_cache=True, **options)
     raw = qwen.decode_response(runner.processor, qwen.trim_generated_ids(batch, generated)).strip()
-    study.save_json(path, dict(system=SYSTEM, prompt=prompt, raw=raw, panel_ids=[p['panel_id'] for p in panels],
+    grid = batch['video_grid_thw' if movie else 'image_grid_thw'].tolist()
+    study.save_json(path, dict(system=SYSTEM, prompt=prompt, raw=raw, vision_grid=grid, panel_ids=[p['panel_id'] for p in panels],
                                image_sha256=[p['rgb_sha256'] for p in panels],
-                               input_tokens=int(batch['input_ids'].shape[-1])))
+                               input_tokens=int(batch['input_ids'].shape[-1]),
+                               max_new_tokens=token_limit))
     return raw, key
+
+
+def frame_first_video(runner, qwen, images, panels, prompt):
+    """Encode all supplied 448px frames and bind video tokens to their source PTS."""
+    from transformers.video_utils import VideoMetadata
+
+    ticks = [round(1_000_000 * p['video_time']) for p in panels]
+    if any(a >= b for a, b in zip(ticks, ticks[1:])):
+        raise ValueError('Video panels must be in chronological order')
+    metadata = VideoMetadata(total_num_frames=ticks[-1] + 1, fps=1_000_000.,
+                             frames_indices=ticks, width=SIZE, height=SIZE)
+    chat = runner.processor.apply_chat_template(qwen.build_messages(SYSTEM, prompt, 'video'),
+                                                tokenize=False, add_generation_prompt=True)
+    batch = runner.processor(text=[chat], videos=[images], return_tensors='pt',
+                             videos_kwargs={'video_metadata': [metadata], 'do_sample_frames': False,
+                                            'do_resize': False})
+    if batch['video_grid_thw'].tolist() != [[(len(images) + 1) // 2, SIZE // 16, SIZE // 16]]:
+        raise ValueError('Processor changed the supplied video frame count or resolution')
+    return batch
 
 
 def infer_event(runner, qwen, out, e, sensors):

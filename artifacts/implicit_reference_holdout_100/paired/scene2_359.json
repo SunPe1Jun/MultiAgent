@@ -1,0 +1,101 @@
+{
+  "event": "scene2_359",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that chair",
+        "span": [
+          6,
+          16
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object being carried",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P15",
+        "point": [
+          0.5020424107142857,
+          0.5147321428571429
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P15",
+        "point": [
+          0.5020424107142857,
+          0.5147321428571429
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P15",
+        "point": [
+          0.5020424107142857,
+          0.5147321428571429
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P15",
+        "point": [
+          0.5020424107142857,
+          0.5147321428571429
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "there",
+        "span": [
+          22,
+          27
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the place indicated by the speaker as the destination",
+        "kind": "destination",
+        "action_role": "destination of carrying",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.4547767857142857,
+          0.4904620535714286
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.5133928571428571,
+          0.45089285714285715
+        ],
+        "time": 0.2391923373805689,
+        "visual": 0.2689414322376251,
+        "peak": 0.024477277406124154
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.5133928571428571,
+          0.45089285714285715
+        ],
+        "time": 0.2391923373805689,
+        "visual": 0.2689414322376251,
+        "peak": 0.024477277406124154
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.4547767857142857,
+          0.4904620535714286
+        ]
+      }
+    }
+  ]
+}

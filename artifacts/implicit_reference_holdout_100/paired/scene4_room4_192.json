@@ -1,0 +1,185 @@
+{
+  "event": "scene4_room4_192",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that person",
+        "span": [
+          4,
+          15
+        ],
+        "head": "person",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that person",
+        "kind": "ordinary",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P07",
+        "point": [
+          0.484,
+          0.42
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P07",
+        "point": [
+          0.484,
+          0.42
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P07",
+        "point": [
+          0.484,
+          0.42
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P07",
+        "point": [
+          0.484,
+          0.42
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the curtains",
+        "span": [
+          26,
+          38
+        ],
+        "head": "curtains",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the curtains",
+        "kind": "ordinary",
+        "action_role": "object being adjusted",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P18",
+        "point": [
+          0.6163500000000001,
+          0.40032000000000006
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P18",
+        "point": [
+          0.6163500000000001,
+          0.40032000000000006
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P18",
+        "point": [
+          0.6163500000000001,
+          0.40032000000000006
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P18",
+        "point": [
+          0.6163500000000001,
+          0.40032000000000006
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the window sill",
+        "span": [
+          45,
+          60
+        ],
+        "head": "window sill",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the window sill",
+        "kind": "ordinary",
+        "action_role": "object being dusted",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P39",
+        "point": [
+          0.627,
+          0.4164500000000001
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P39",
+        "point": [
+          0.627,
+          0.4164500000000001
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P39",
+        "point": [
+          0.627,
+          0.4164500000000001
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P39",
+        "point": [
+          0.627,
+          0.4164500000000001
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the desk lamp",
+        "span": [
+          74,
+          87
+        ],
+        "head": "desk lamp",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the desk lamp",
+        "kind": "ordinary",
+        "action_role": "object being turned on",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P40",
+        "point": [
+          0.6221540178571429,
+          0.41786830357142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P40",
+        "point": [
+          0.6221540178571429,
+          0.41786830357142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P40",
+        "point": [
+          0.6221540178571429,
+          0.41786830357142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P40",
+        "point": [
+          0.6221540178571429,
+          0.41786830357142857
+        ]
+      }
+    }
+  ]
+}

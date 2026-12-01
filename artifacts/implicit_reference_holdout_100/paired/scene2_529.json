@@ -1,0 +1,236 @@
+{
+  "event": "scene2_529",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that colleague",
+        "span": [
+          9,
+          23
+        ],
+        "head": "colleague",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that colleague",
+        "kind": "ordinary",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P10",
+        "point": [
+          0.5634084821428571,
+          0.4294799107142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P10",
+        "point": [
+          0.5634084821428571,
+          0.4294799107142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P10",
+        "point": [
+          0.5634084821428571,
+          0.4294799107142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P10",
+        "point": [
+          0.5634084821428571,
+          0.4294799107142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that chair",
+        "span": [
+          32,
+          42
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object being pushed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P18",
+        "point": [
+          0.602109375,
+          0.41054464285714287
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P18",
+        "point": [
+          0.602109375,
+          0.41054464285714287
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P18",
+        "point": [
+          0.602109375,
+          0.41054464285714287
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P18",
+        "point": [
+          0.602109375,
+          0.41054464285714287
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "there",
+        "span": [
+          48,
+          53
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the place indicated by 'there' for pushing the chair",
+        "kind": "destination",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          0.6112611607142857,
+          0.4675982142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          0.5580357142857143,
+          0.48660714285714285
+        ],
+        "time": 0.15013951630001776,
+        "visual": 0.4687906503677368,
+        "peak": 0.032706284895539284
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          0.5580357142857143,
+          0.48660714285714285
+        ],
+        "time": 0.15013951630001776,
+        "visual": 0.4687906503677368,
+        "peak": 0.032706284895539284
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P24",
+        "point": [
+          0.6112611607142857,
+          0.4675982142857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "that file",
+        "span": [
+          65,
+          74
+        ],
+        "head": "file",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that file",
+        "kind": "ordinary",
+        "action_role": "object being pushed",
+        "landmark": "the door"
+      },
+      "baseline": {
+        "panel_id": "P34",
+        "point": [
+          0.53,
+          0.488
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P34",
+        "point": [
+          0.53,
+          0.488
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P34",
+        "point": [
+          0.53,
+          0.488
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P34",
+        "point": [
+          0.53,
+          0.488
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m4",
+        "text": "the door",
+        "span": [
+          80,
+          88
+        ],
+        "head": "door",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the door",
+        "kind": "ordinary",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P48",
+        "point": [
+          0.585,
+          0.405
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P48",
+        "point": [
+          0.585,
+          0.405
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P48",
+        "point": [
+          0.585,
+          0.405
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P48",
+        "point": [
+          0.585,
+          0.405
+        ]
+      }
+    }
+  ]
+}

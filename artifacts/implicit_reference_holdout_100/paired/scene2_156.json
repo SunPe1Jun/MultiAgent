@@ -1,0 +1,140 @@
+{
+  "event": "scene2_156",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the person by the door",
+        "span": [
+          4,
+          26
+        ],
+        "head": "person",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the person by the door",
+        "kind": "modifier",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P10",
+        "point": [
+          0.577,
+          0.418
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P13",
+        "point": [
+          0.2995,
+          0.46950000000000003
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P13",
+        "point": [
+          0.2995,
+          0.46950000000000003
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P10",
+        "point": [
+          0.577,
+          0.418
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that file",
+        "span": [
+          38,
+          47
+        ],
+        "head": "file",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that file",
+        "kind": "ordinary",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P29",
+        "point": [
+          0.471,
+          0.513
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          0.471,
+          0.513
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          0.471,
+          0.513
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P29",
+        "point": [
+          0.471,
+          0.513
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "its label",
+        "span": [
+          52,
+          61
+        ],
+        "head": "label",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "its label",
+        "kind": "modifier",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P41",
+        "point": [
+          0.4808392857142857,
+          0.5200357142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P47",
+        "point": [
+          0.8220000000000001,
+          0.8115
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P47",
+        "point": [
+          0.8220000000000001,
+          0.8115
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P41",
+        "point": [
+          0.4808392857142857,
+          0.5200357142857143
+        ]
+      }
+    }
+  ]
+}

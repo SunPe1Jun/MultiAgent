@@ -1,0 +1,164 @@
+{
+  "event": "scene4_room2_177",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the detergent bottle cap",
+        "span": [
+          5,
+          29
+        ],
+        "head": "cap",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the detergent bottle cap",
+        "kind": "ordinary",
+        "action_role": "object being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          0.568,
+          0.438
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P04",
+        "point": [
+          0.568,
+          0.438
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P04",
+        "point": [
+          0.568,
+          0.438
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          0.568,
+          0.438
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "its position",
+        "span": [
+          38,
+          50
+        ],
+        "head": "position",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the detergent bottle cap\". the position of the detergent bottle cap",
+        "kind": "pronoun",
+        "action_role": "object being adjusted",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P34",
+        "point": [
+          0.5592075892857143,
+          0.43188392857142854
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P26",
+        "point": [
+          0.565,
+          0.431
+        ],
+        "source": "antecedent",
+        "visual": 0.24508501589298248,
+        "gaze": 0.9644554853439331,
+        "asr": 0.1765082397100432,
+        "score": 0.8369551455871109,
+        "identity": 0.8670357465744019,
+        "action_role": 0.7310585379600525,
+        "action_score": 1.0619033757920664
+      },
+      "implicit_action_role": {
+        "panel_id": "P23",
+        "point": [
+          0.567,
+          0.43
+        ],
+        "source": "antecedent",
+        "visual": 0.3775406777858734,
+        "gaze": 0.9609903693199158,
+        "asr": 0.14971985504178908,
+        "score": 0.9419033116110416,
+        "identity": 0.8670357465744019,
+        "action_role": 0.7549149990081787,
+        "action_score": 1.0633539150052258
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P26",
+        "point": [
+          0.565,
+          0.431
+        ],
+        "source": "antecedent",
+        "visual": 0.24508501589298248,
+        "gaze": 0.9644554853439331,
+        "asr": 0.1765082397100432,
+        "score": 0.8369551455871109,
+        "identity": 0.8670357465744019,
+        "action_role": 0.7310585379600525,
+        "action_score": 1.0619033757920664
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the items around it",
+        "span": [
+          61,
+          80
+        ],
+        "head": "items",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the items around the detergent bottle cap",
+        "kind": "ordinary",
+        "action_role": "objects being tidied",
+        "landmark": "the detergent bottle cap"
+      },
+      "baseline": {
+        "panel_id": "P38",
+        "point": [
+          0.557,
+          0.424
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P38",
+        "point": [
+          0.557,
+          0.424
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          0.557,
+          0.424
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P38",
+        "point": [
+          0.557,
+          0.424
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "event": "scene2_634",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that chair",
+        "span": [
+          7,
+          17
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object being secured",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P06",
+        "point": [
+          0.54,
+          0.5
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P06",
+        "point": [
+          0.54,
+          0.5
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P06",
+        "point": [
+          0.54,
+          0.5
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P06",
+        "point": [
+          0.54,
+          0.5
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that file",
+        "span": [
+          30,
+          39
+        ],
+        "head": "file",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that file",
+        "kind": "ordinary",
+        "action_role": "object being placed",
+        "landmark": "the desk"
+      },
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          0.4609375,
+          0.42674107142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          0.4609375,
+          0.42674107142857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          0.4609375,
+          0.42674107142857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          0.4609375,
+          0.42674107142857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the desk",
+        "span": [
+          43,
+          51
+        ],
+        "head": "desk",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the desk",
+        "kind": "ordinary",
+        "action_role": "destination of placement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P43",
+        "point": [
+          0.7345,
+          0.7118
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P43",
+        "point": [
+          0.7345,
+          0.7118
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P43",
+        "point": [
+          0.7345,
+          0.7118
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P43",
+        "point": [
+          0.7345,
+          0.7118
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "event": "scene1_598",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the cockpit door",
+        "span": [
+          8,
+          24
+        ],
+        "head": "door",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the cockpit door of this helicopter",
+        "kind": "modifier",
+        "action_role": "object being inspected",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P16",
+        "point": [
+          0.496,
+          0.489
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P16",
+        "point": [
+          0.496,
+          0.489
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P16",
+        "point": [
+          0.496,
+          0.489
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P16",
+        "point": [
+          0.496,
+          0.489
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "this helicopter",
+        "span": [
+          28,
+          43
+        ],
+        "head": "helicopter",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this helicopter",
+        "kind": "ordinary",
+        "action_role": "entity containing the cockpit door",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P11",
+        "point": [
+          0.45760599999999996,
+          0.434972
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P11",
+        "point": [
+          0.45760599999999996,
+          0.434972
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P11",
+        "point": [
+          0.45760599999999996,
+          0.434972
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P11",
+        "point": [
+          0.45760599999999996,
+          0.434972
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "its status",
+        "span": [
+          52,
+          62
+        ],
+        "head": "status",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the status of the cockpit door",
+        "kind": "modifier",
+        "action_role": "object being verified",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P13",
+        "point": [
+          0.4726294642857143,
+          0.44769642857142855
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P19",
+        "point": [
+          0.4955357142857143,
+          0.47767857142857145
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P19",
+        "point": [
+          0.4955357142857143,
+          0.47767857142857145
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P13",
+        "point": [
+          0.4726294642857143,
+          0.44769642857142855
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "it",
+        "span": [
+          75,
+          77
+        ],
+        "head": "door",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the cockpit door\". the cockpit door",
+        "kind": "pronoun",
+        "action_role": "object being closed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P38",
+        "point": [
+          0.47954600000000003,
+          0.522422
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P31",
+        "point": [
+          0.5,
+          0.487
+        ],
+        "source": "antecedent",
+        "visual": 0.16451644897460938,
+        "gaze": 0.9978854060173035,
+        "asr": 0.006508232752810601,
+        "score": 0.5931945852835958,
+        "identity": 0.7549149990081787,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6920664002014736
+      },
+      "implicit_action_role": {
+        "panel_id": "P31",
+        "point": [
+          0.5,
+          0.487
+        ],
+        "source": "antecedent",
+        "visual": 0.16451644897460938,
+        "gaze": 0.9978854060173035,
+        "asr": 0.006508232752810601,
+        "score": 0.5931945852835958,
+        "identity": 0.7549149990081787,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6920664002014736
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P31",
+        "point": [
+          0.5,
+          0.487
+        ],
+        "source": "antecedent",
+        "visual": 0.16451644897460938,
+        "gaze": 0.9978854060173035,
+        "asr": 0.006508232752810601,
+        "score": 0.5931945852835958,
+        "identity": 0.7549149990081787,
+        "action_role": 0.562176525592804,
+        "action_score": 0.6920664002014736
+      }
+    }
+  ]
+}

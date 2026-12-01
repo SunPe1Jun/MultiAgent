@@ -1,0 +1,50 @@
+{
+  "event": "scene4_room4_78",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the curtains’ lower edge",
+        "span": [
+          8,
+          32
+        ],
+        "head": "edge",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the lower edge of the curtains",
+        "kind": "modifier",
+        "action_role": "object being inspected",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P31",
+        "point": [
+          0.46859598214285714,
+          0.45178571428571435
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P49",
+        "point": [
+          0.48660714285714285,
+          0.5133928571428571
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P49",
+        "point": [
+          0.48660714285714285,
+          0.5133928571428571
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P31",
+        "point": [
+          0.46859598214285714,
+          0.45178571428571435
+        ]
+      }
+    }
+  ]
+}

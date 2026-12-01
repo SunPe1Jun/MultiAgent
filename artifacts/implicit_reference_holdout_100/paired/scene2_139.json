@@ -1,0 +1,146 @@
+{
+  "event": "scene2_139",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that fellow",
+        "span": [
+          5,
+          16
+        ],
+        "head": "fellow",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that fellow",
+        "kind": "ordinary",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P05",
+        "point": [
+          0.5842522321428572,
+          0.4000669642857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P05",
+        "point": [
+          0.5842522321428572,
+          0.4000669642857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P05",
+        "point": [
+          0.5842522321428572,
+          0.4000669642857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P05",
+        "point": [
+          0.5842522321428572,
+          0.4000669642857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that chair",
+        "span": [
+          26,
+          36
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.5284375,
+          0.4591964285714286
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.5284375,
+          0.4591964285714286
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.5284375,
+          0.4591964285714286
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.5284375,
+          0.4591964285714286
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "there",
+        "span": [
+          40,
+          45
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the place indicated by the speaker",
+        "kind": "destination",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P48",
+        "point": [
+          0.5397767857142857,
+          0.5488482142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P35",
+        "point": [
+          0.59375,
+          0.45982142857142855
+        ],
+        "time": 0.21783835377332936,
+        "visual": 0.3775406777858734,
+        "peak": 0.03676580377345745
+      },
+      "implicit_action_role": {
+        "panel_id": "P35",
+        "point": [
+          0.59375,
+          0.45982142857142855
+        ],
+        "time": 0.21783835377332936,
+        "visual": 0.3775406777858734,
+        "peak": 0.03676580377345745
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P48",
+        "point": [
+          0.5397767857142857,
+          0.5488482142857143
+        ]
+      }
+    }
+  ]
+}

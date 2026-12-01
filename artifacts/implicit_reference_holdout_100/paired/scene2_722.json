@@ -1,0 +1,209 @@
+{
+  "event": "scene2_722",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "file",
+        "span": [
+          11,
+          15
+        ],
+        "head": "file",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the file",
+        "kind": "ordinary",
+        "action_role": "object being checked",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P12",
+        "point": [
+          0.4384330357142857,
+          0.4498526785714286
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P12",
+        "point": [
+          0.4384330357142857,
+          0.4498526785714286
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          0.4384330357142857,
+          0.4498526785714286
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P12",
+        "point": [
+          0.4384330357142857,
+          0.4498526785714286
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "its label",
+        "span": [
+          20,
+          29
+        ],
+        "head": "label",
+        "antecedent": "m0",
+        "role": "part",
+        "interpretation": "the label on the file",
+        "kind": "modifier",
+        "action_role": "attribute being checked",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P15",
+        "point": [
+          0.4625669642857143,
+          0.4409241071428571
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P12",
+        "point": [
+          0.279,
+          0.6025
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          0.279,
+          0.6025
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P15",
+        "point": [
+          0.4625669642857143,
+          0.4409241071428571
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "that file",
+        "span": [
+          42,
+          51
+        ],
+        "head": "file",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"file\". the file",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": "m3"
+      },
+      "baseline": {
+        "panel_id": "P22",
+        "point": [
+          0.44,
+          0.494
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P22",
+        "point": [
+          0.44,
+          0.494
+        ],
+        "source": "baseline",
+        "visual": 0.10669060051441193,
+        "gaze": 0.578101396560669,
+        "asr": 0.0794244679376523,
+        "score": 0.49925247649955695,
+        "identity": 0.24508501589298248,
+        "action_role": 0.2018132209777832,
+        "action_score": 0.30435041850901784
+      },
+      "implicit_action_role": {
+        "panel_id": "P22",
+        "point": [
+          0.448,
+          0.494
+        ],
+        "source": "antecedent",
+        "visual": 0.11920291930437088,
+        "gaze": 0.5051738023757935,
+        "asr": 0.0794244679376523,
+        "score": 0.4848452967760376,
+        "identity": 0.2689414322376251,
+        "action_role": 0.3775406777858734,
+        "action_score": 0.49331984032710546
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P22",
+        "point": [
+          0.448,
+          0.494
+        ],
+        "source": "antecedent",
+        "visual": 0.11920291930437088,
+        "gaze": 0.5051738023757935,
+        "asr": 0.0794244679376523,
+        "score": 0.4848452967760376,
+        "identity": 0.2689414322376251,
+        "action_role": 0.3775406777858734,
+        "action_score": 0.49331984032710546
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the desk",
+        "span": [
+          55,
+          63
+        ],
+        "head": "desk",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the desk",
+        "kind": "ordinary",
+        "action_role": "destination of placement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P51",
+        "point": [
+          0.5412946428571429,
+          0.5413504464285714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P51",
+        "point": [
+          0.5412946428571429,
+          0.5413504464285714
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P51",
+        "point": [
+          0.5412946428571429,
+          0.5413504464285714
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P51",
+        "point": [
+          0.5412946428571429,
+          0.5413504464285714
+        ]
+      }
+    }
+  ]
+}

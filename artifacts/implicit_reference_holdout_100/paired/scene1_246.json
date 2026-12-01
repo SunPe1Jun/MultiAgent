@@ -1,0 +1,95 @@
+{
+  "event": "scene1_246",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "this person",
+        "span": [
+          4,
+          15
+        ],
+        "head": "person",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this person",
+        "kind": "unresolved_pronoun",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P26",
+        "point": [
+          0.612890625,
+          0.4654977678571429
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P26",
+        "point": [
+          0.612890625,
+          0.4654977678571429
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P26",
+        "point": [
+          0.612890625,
+          0.4654977678571429
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P26",
+        "point": [
+          0.612890625,
+          0.4654977678571429
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "this helicopter",
+        "span": [
+          29,
+          44
+        ],
+        "head": "helicopter",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this helicopter",
+        "kind": "ordinary",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P25",
+        "point": [
+          0.581265625,
+          0.45723214285714286
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          0.581265625,
+          0.45723214285714286
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P25",
+        "point": [
+          0.581265625,
+          0.45723214285714286
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P25",
+        "point": [
+          0.581265625,
+          0.45723214285714286
+        ]
+      }
+    }
+  ]
+}

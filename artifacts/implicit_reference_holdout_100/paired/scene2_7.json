@@ -1,0 +1,101 @@
+{
+  "event": "scene2_7",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that chair",
+        "span": [
+          6,
+          16
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object being slid",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P08",
+        "point": [
+          0.5681919642857143,
+          0.41786830357142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P08",
+        "point": [
+          0.5681919642857143,
+          0.41786830357142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P08",
+        "point": [
+          0.5681919642857143,
+          0.41786830357142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P08",
+        "point": [
+          0.5681919642857143,
+          0.41786830357142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "there",
+        "span": [
+          20,
+          25
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the place indicated by the speaker",
+        "kind": "destination",
+        "action_role": "destination of the sliding action",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P29",
+        "point": [
+          0.5772321428571429,
+          0.4877232142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          0.5401785714285714,
+          0.48660714285714285
+        ],
+        "time": 0.19513922034660894,
+        "visual": 0.3775406777858734,
+        "peak": 0.024151201822430336
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          0.5401785714285714,
+          0.48660714285714285
+        ],
+        "time": 0.19513922034660894,
+        "visual": 0.3775406777858734,
+        "peak": 0.024151201822430336
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P29",
+        "point": [
+          0.5772321428571429,
+          0.4877232142857143
+        ]
+      }
+    }
+  ]
+}

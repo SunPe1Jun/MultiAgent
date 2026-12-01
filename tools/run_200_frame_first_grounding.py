@@ -11,6 +11,7 @@ import json
 import math
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -46,6 +47,10 @@ PILOT100 = study.TRI / ".local-sync/reconstructed_pilot100/pilot100.manifest.jso
 PRIOR32 = study.ROOT / ".local-sync/referent_rgb_expansion32_20261109_repaired/manifest.json"
 FFMPEG = study.ROOT.parent / "tools/ffmpeg/bin/ffmpeg"
 FFPROBE = study.ROOT.parent / "tools/ffmpeg/bin/ffprobe"
+if not FFMPEG.is_file():
+    FFMPEG = shutil.which("ffmpeg") or FFMPEG
+if not FFPROBE.is_file():
+    FFPROBE = shutil.which("ffprobe") or FFPROBE
 FRAME_COUNT = 56
 FRAME_SIZE = 448
 QUOTAS = {
@@ -229,7 +234,7 @@ def extract_panels(event, pts, source_width, source_height, out):
     subprocess.run([
         str(FFMPEG), "-hide_banner", "-loglevel", "error", "-y", "-threads", "4", "-i",
         event["video_path"], "-vf", f"select='{expression}',scale={FRAME_SIZE}:{FRAME_SIZE}:flags=area",
-        "-fps_mode", "passthrough", "-q:v", "2", str(folder / "P%02d.jpg"),
+        "-vsync", "0", "-q:v", "2", str(folder / "P%02d.jpg"),
     ], check=True, timeout=240)
     images = sorted(folder.glob("P*.jpg"))
     if len(images) != len(indices):

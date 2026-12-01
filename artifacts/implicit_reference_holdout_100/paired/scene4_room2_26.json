@@ -1,0 +1,140 @@
+{
+  "event": "scene4_room2_26",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the floor area",
+        "span": [
+          5,
+          19
+        ],
+        "head": "floor area",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the floor area near the sink",
+        "kind": "ordinary",
+        "action_role": "region being wiped",
+        "landmark": "the sink"
+      },
+      "baseline": {
+        "panel_id": "P13",
+        "point": [
+          0.5503348214285715,
+          0.5262008928571429
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P13",
+        "point": [
+          0.5503348214285715,
+          0.5262008928571429
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P13",
+        "point": [
+          0.5503348214285715,
+          0.5262008928571429
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P13",
+        "point": [
+          0.5503348214285715,
+          0.5262008928571429
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the sink",
+        "span": [
+          25,
+          33
+        ],
+        "head": "sink",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the sink",
+        "kind": "ordinary",
+        "action_role": "landmark for the region being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          0.5433950892857142,
+          0.45866964285714285
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          0.5433950892857142,
+          0.45866964285714285
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          0.5433950892857142,
+          0.45866964285714285
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P24",
+        "point": [
+          0.5433950892857142,
+          0.45866964285714285
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the cloth",
+        "span": [
+          40,
+          49
+        ],
+        "head": "cloth",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the cloth",
+        "kind": "ordinary",
+        "action_role": "instrument used to wipe",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P20",
+        "point": [
+          0.555,
+          0.535
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P20",
+        "point": [
+          0.555,
+          0.535
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P20",
+        "point": [
+          0.555,
+          0.535
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          0.555,
+          0.535
+        ]
+      }
+    }
+  ]
+}

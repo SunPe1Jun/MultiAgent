@@ -1,0 +1,260 @@
+{
+  "event": "scene4_room2_176",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the bucket",
+        "span": [
+          8,
+          18
+        ],
+        "head": "bucket",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the bucket",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P03",
+        "point": [
+          0.45799999999999996,
+          0.46599999999999997
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P03",
+        "point": [
+          0.45799999999999996,
+          0.46599999999999997
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P03",
+        "point": [
+          0.45799999999999996,
+          0.46599999999999997
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P03",
+        "point": [
+          0.45799999999999996,
+          0.46599999999999997
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "any water",
+        "span": [
+          26,
+          35
+        ],
+        "head": "water",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "any water",
+        "kind": "ordinary",
+        "action_role": "object being emptied",
+        "landmark": "the sink"
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.5465,
+          0.474
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P17",
+        "point": [
+          0.5465,
+          0.474
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P17",
+        "point": [
+          0.5465,
+          0.474
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P17",
+        "point": [
+          0.5465,
+          0.474
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the sink",
+        "span": [
+          41,
+          49
+        ],
+        "head": "sink",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the sink",
+        "kind": "destination",
+        "action_role": "destination of emptied water",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          0.575,
+          0.444
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P23",
+        "point": [
+          0.5758928571428571,
+          0.45982142857142855
+        ],
+        "time": 0.2328069624186408,
+        "visual": 0.2689414322376251,
+        "peak": 0.028601874394692993
+      },
+      "implicit_action_role": {
+        "panel_id": "P23",
+        "point": [
+          0.5758928571428571,
+          0.45982142857142855
+        ],
+        "time": 0.2328069624186408,
+        "visual": 0.2689414322376251,
+        "peak": 0.028601874394692993
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P23",
+        "point": [
+          0.575,
+          0.444
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "it",
+        "span": [
+          61,
+          63
+        ],
+        "head": "bucket",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the bucket\". the bucket",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": "the small table"
+      },
+      "baseline": {
+        "panel_id": "P47",
+        "point": [
+          0.74546875,
+          0.7601964285714287
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P47",
+        "point": [
+          0.74546875,
+          0.7601964285714287
+        ],
+        "source": "baseline",
+        "visual": 0.2018132209777832,
+        "gaze": 0.0825495645403862,
+        "asr": -0.01602457102036062,
+        "score": 0.11171854945078673,
+        "identity": 0.531209409236908,
+        "action_role": 0.4073334336280823,
+        "action_score": 0.39130886260772163
+      },
+      "implicit_action_role": {
+        "panel_id": "P40",
+        "point": [
+          0.155,
+          0.688
+        ],
+        "source": "antecedent",
+        "visual": 0.10669060051441193,
+        "gaze": 0.0,
+        "asr": 0.06849381024259614,
+        "score": -0.7839736983623402,
+        "identity": 0.9820137619972229,
+        "action_role": 0.8354835510253906,
+        "action_score": 0.9039773612679868
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P47",
+        "point": [
+          0.74546875,
+          0.7601964285714287
+        ],
+        "source": "baseline",
+        "visual": 0.2018132209777832,
+        "gaze": 0.0825495645403862,
+        "asr": -0.01602457102036062,
+        "score": 0.11171854945078673,
+        "identity": 0.531209409236908,
+        "action_role": 0.4073334336280823,
+        "action_score": 0.39130886260772163
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m4",
+        "text": "the small table",
+        "span": [
+          69,
+          84
+        ],
+        "head": "table",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the small table",
+        "kind": "ordinary",
+        "action_role": "destination of placed bucket",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P44",
+        "point": [
+          0.684,
+          0.525
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P44",
+        "point": [
+          0.684,
+          0.525
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P44",
+        "point": [
+          0.684,
+          0.525
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P44",
+        "point": [
+          0.684,
+          0.525
+        ]
+      }
+    }
+  ]
+}

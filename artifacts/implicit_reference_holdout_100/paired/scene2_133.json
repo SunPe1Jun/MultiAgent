@@ -1,0 +1,140 @@
+{
+  "event": "scene2_133",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that colleague",
+        "span": [
+          5,
+          19
+        ],
+        "head": "colleague",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that colleague",
+        "kind": "ordinary",
+        "action_role": "recipient",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P11",
+        "point": [
+          0.605703125,
+          0.4144419642857142
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P11",
+        "point": [
+          0.605703125,
+          0.4144419642857142
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P11",
+        "point": [
+          0.605703125,
+          0.4144419642857142
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P11",
+        "point": [
+          0.605703125,
+          0.4144419642857142
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that file",
+        "span": [
+          29,
+          38
+        ],
+        "head": "file",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that file",
+        "kind": "ordinary",
+        "action_role": "object being checked",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P30",
+        "point": [
+          0.5580178571428571,
+          0.48401785714285717
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P30",
+        "point": [
+          0.5580178571428571,
+          0.48401785714285717
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P30",
+        "point": [
+          0.5580178571428571,
+          0.48401785714285717
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P30",
+        "point": [
+          0.5580178571428571,
+          0.48401785714285717
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "its label",
+        "span": [
+          43,
+          52
+        ],
+        "head": "label",
+        "antecedent": "m1",
+        "role": "part",
+        "interpretation": "its label",
+        "kind": "modifier",
+        "action_role": "attribute being checked",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P41",
+        "point": [
+          0.394,
+          0.525
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P38",
+        "point": [
+          0.431,
+          0.346
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          0.431,
+          0.346
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P41",
+        "point": [
+          0.394,
+          0.525
+        ]
+      }
+    }
+  ]
+}

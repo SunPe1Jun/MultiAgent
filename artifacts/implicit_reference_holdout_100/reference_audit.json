@@ -1,0 +1,2150 @@
+[
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      25,
+      27
+    ],
+    "target": "cargo1",
+    "event": "scene1_124",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P39",
+        "point": [
+          "P39",
+          0.218,
+          0.525
+        ],
+        "distance_px": 546.0873732203979,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.331,
+          0.757
+        ],
+        "distance_px": 686.0261731521724,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P30",
+        "point": [
+          "P30",
+          0.333,
+          0.76
+        ],
+        "distance_px": 683.833757230033,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P30",
+        "point": [
+          "P30",
+          0.333,
+          0.76
+        ],
+        "distance_px": 683.833757230033,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      40,
+      45
+    ],
+    "target": "desk7",
+    "event": "scene2_139",
+    "tier": "simple",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P48",
+        "point": [
+          "P48",
+          0.5397767857142857,
+          0.5488482142857143
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P35",
+        "point": [
+          "P35",
+          0.59375,
+          0.45982142857142855
+        ],
+        "distance_px": 35.368640476643456,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P35",
+        "point": [
+          "P35",
+          0.59375,
+          0.45982142857142855
+        ],
+        "distance_px": 35.368640476643456,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      48,
+      53
+    ],
+    "target": "desk5",
+    "event": "scene2_529",
+    "tier": "medium",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          "P24",
+          0.6112611607142857,
+          0.4675982142857143
+        ],
+        "distance_px": 125.41586677534193,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          "P24",
+          0.5580357142857143,
+          0.48660714285714285
+        ],
+        "distance_px": 18.647596425338257,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          "P24",
+          0.5580357142857143,
+          0.48660714285714285
+        ],
+        "distance_px": 18.647596425338257,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      46,
+      48
+    ],
+    "target": "cup",
+    "event": "scene4_room1_4",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P31",
+        "point": [
+          "P31",
+          0.5467410714285714,
+          0.49720312499999997
+        ],
+        "distance_px": 234.15682677119221,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.565,
+          0.448
+        ],
+        "distance_px": 146.19896724675849,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.558,
+          0.45
+        ],
+        "distance_px": 39.67902293828386,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.558,
+          0.45
+        ],
+        "distance_px": 39.67902293828386,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      36,
+      38
+    ],
+    "target": "cup",
+    "event": "scene4_room1_162",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          "P21",
+          0.5357678571428571,
+          0.38035714285714284
+        ],
+        "distance_px": 414.16004591653774,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          "P21",
+          0.548,
+          0.433
+        ],
+        "distance_px": 334.64355929403735,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          "P21",
+          0.548,
+          0.433
+        ],
+        "distance_px": 334.64355929403735,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          "P21",
+          0.548,
+          0.433
+        ],
+        "distance_px": 334.64355929403735,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      25,
+      27
+    ],
+    "target": "mop",
+    "event": "scene4_room2_61",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P26",
+        "point": [
+          "P26",
+          0.47611160714285716,
+          0.4612410714285714
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P06",
+        "point": [
+          "P06",
+          0.585,
+          0.448
+        ],
+        "distance_px": 119.7367668965339,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          "P12",
+          0.735,
+          0.43
+        ],
+        "distance_px": 228.65546736924307,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P06",
+        "point": [
+          "P06",
+          0.585,
+          0.448
+        ],
+        "distance_px": 119.7367668965339,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      25,
+      27
+    ],
+    "target": "book",
+    "event": "scene4_room3_63",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.5076049107142857,
+          0.44296875
+        ],
+        "distance_px": 319.5595640316734,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.5076049107142857,
+          0.44296875
+        ],
+        "distance_px": 319.5595640316734,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.5076049107142857,
+          0.44296875
+        ],
+        "distance_px": 319.5595640316734,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.5076049107142857,
+          0.44296875
+        ],
+        "distance_px": 319.5595640316734,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      44,
+      46
+    ],
+    "target": "cushion",
+    "event": "scene4_room3_100",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P20",
+        "point": [
+          "P20",
+          0.545,
+          0.513
+        ],
+        "distance_px": 19.509674325320464,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P20",
+        "point": [
+          "P20",
+          0.545,
+          0.513
+        ],
+        "distance_px": 19.509674325320464,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.658,
+          0.458
+        ],
+        "distance_px": 45.26877068556534,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P24",
+        "point": [
+          "P24",
+          0.54,
+          0.505
+        ],
+        "distance_px": 37.69113287399309,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      40,
+      42
+    ],
+    "target": "pillow",
+    "event": "scene4_room4_114",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          "P14",
+          0.4,
+          0.505
+        ],
+        "distance_px": 279.3651946350439,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.488,
+          0.517
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P33",
+        "point": [
+          "P33",
+          0.488,
+          0.517
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          "P33",
+          0.488,
+          0.517
+        ],
+        "distance_px": null,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      23,
+      25
+    ],
+    "target": "cargo1",
+    "event": "scene1_5",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P51",
+        "point": [
+          "P51",
+          0.547,
+          0.573
+        ],
+        "distance_px": 44.91463809997987,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P51",
+        "point": [
+          "P51",
+          0.542,
+          0.575
+        ],
+        "distance_px": 39.51730636239081,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.948,
+          0.47
+        ],
+        "distance_px": 893.3623047976688,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P51",
+        "point": [
+          "P51",
+          0.547,
+          0.573
+        ],
+        "distance_px": 44.91463809997987,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      20,
+      25
+    ],
+    "target": "desk3",
+    "event": "scene2_37",
+    "tier": "simple",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P31",
+        "point": [
+          "P31",
+          0.46555357142857146,
+          0.43320982142857145
+        ],
+        "distance_px": 70.72836282917072,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P31",
+        "point": [
+          "P31",
+          0.46875,
+          0.46875
+        ],
+        "distance_px": 34.92188170772894,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P31",
+        "point": [
+          "P31",
+          0.46875,
+          0.46875
+        ],
+        "distance_px": 34.92188170772894,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      45,
+      50
+    ],
+    "target": "desk7",
+    "event": "scene2_485",
+    "tier": "medium",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P32",
+        "point": [
+          "P32",
+          0.6755580357142857,
+          0.48515178571428574
+        ],
+        "distance_px": 139.02295994226998,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P30",
+        "point": [
+          "P30",
+          0.6205357142857143,
+          0.48660714285714285
+        ],
+        "distance_px": 35.860295408993586,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P30",
+        "point": [
+          "P30",
+          0.6205357142857143,
+          0.48660714285714285
+        ],
+        "distance_px": 35.860295408993586,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      25,
+      27
+    ],
+    "target": "cup",
+    "event": "scene4_room1_73",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          "P24",
+          0.6025245535714285,
+          0.4877790178571429
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P10",
+        "point": [
+          "P10",
+          0.575,
+          0.394
+        ],
+        "distance_px": 84.95039222136198,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P10",
+        "point": [
+          "P10",
+          0.575,
+          0.394
+        ],
+        "distance_px": 84.95039222136198,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P10",
+        "point": [
+          "P10",
+          0.575,
+          0.394
+        ],
+        "distance_px": 84.95039222136198,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      20,
+      22
+    ],
+    "target": "rug",
+    "event": "scene4_room1_102",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.49449999999999994,
+          0.5449999999999999
+        ],
+        "distance_px": 19.225966140807262,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.49449999999999994,
+          0.5449999999999999
+        ],
+        "distance_px": 19.225966140807262,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P20",
+        "point": [
+          "P20",
+          0.398,
+          0.595
+        ],
+        "distance_px": 10.797093811982172,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.49449999999999994,
+          0.5449999999999999
+        ],
+        "distance_px": 19.225966140807262,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      28,
+      30
+    ],
+    "target": "basin",
+    "event": "scene4_room2_86",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P01",
+        "point": [
+          "P01",
+          0.416,
+          0.448
+        ],
+        "distance_px": 143.60863790540472,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P01",
+        "point": [
+          "P01",
+          0.416,
+          0.448
+        ],
+        "distance_px": 143.60863790540472,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P01",
+        "point": [
+          "P01",
+          0.416,
+          0.448
+        ],
+        "distance_px": 143.60863790540472,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P01",
+        "point": [
+          "P01",
+          0.416,
+          0.448
+        ],
+        "distance_px": 143.60863790540472,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      27,
+      29
+    ],
+    "target": "vase",
+    "event": "scene4_room3_68",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.497,
+          0.497
+        ],
+        "distance_px": 33.270394689624716,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.497,
+          0.497
+        ],
+        "distance_px": 33.270394689624716,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.497,
+          0.497
+        ],
+        "distance_px": 33.270394689624716,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.497,
+          0.497
+        ],
+        "distance_px": 33.270394689624716,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      25,
+      27
+    ],
+    "target": "book",
+    "event": "scene4_room3_179",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          "P21",
+          0.5,
+          0.5
+        ],
+        "distance_px": 141.87916372033197,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          "P21",
+          0.5,
+          0.5
+        ],
+        "distance_px": 141.87916372033197,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P26",
+        "point": [
+          "P26",
+          0.416,
+          0.484
+        ],
+        "distance_px": 79.6695597698842,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P07",
+        "point": [
+          "P07",
+          0.416,
+          0.492
+        ],
+        "distance_px": 68.75275080381368,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "modifier",
+    "span": [
+      22,
+      35
+    ],
+    "text": "the blue sofa",
+    "target": "blue_sofa",
+    "event": "scene4_room4_92",
+    "tier": "simple",
+    "routed_as": "modifier",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          "P24",
+          0.468,
+          0.45
+        ],
+        "distance_px": 83.50757749873834,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P30",
+        "point": [
+          "P30",
+          0.45089285714285715,
+          0.46875
+        ],
+        "distance_px": 52.991372092587966,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P30",
+        "point": [
+          "P30",
+          0.45089285714285715,
+          0.46875
+        ],
+        "distance_px": 52.991372092587966,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      57,
+      59
+    ],
+    "target": "tissue_roll",
+    "event": "scene4_room4_186",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.53,
+          0.517
+        ],
+        "distance_px": 23.935539576151537,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.53,
+          0.517
+        ],
+        "distance_px": 23.935539576151537,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.595,
+          0.688
+        ],
+        "distance_px": 354.9655717550199,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          "P20",
+          0.525,
+          0.505
+        ],
+        "distance_px": 14.618576715777555,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      26,
+      28
+    ],
+    "target": "cargo1",
+    "event": "scene1_3",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.525,
+          0.505
+        ],
+        "distance_px": 124.4896545251285,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.475,
+          0.425
+        ],
+        "distance_px": 37.2528844506314,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          "P29",
+          0.958,
+          0.46
+        ],
+        "distance_px": 910.5809271649363,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.475,
+          0.425
+        ],
+        "distance_px": 37.2528844506314,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      24,
+      26
+    ],
+    "target": "cargo2",
+    "event": "scene1_714",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.7589349999999999,
+          0.447582
+        ],
+        "distance_px": 162.22572662158314,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.755,
+          0.45
+        ],
+        "distance_px": 154.6014217683423,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.755,
+          0.45
+        ],
+        "distance_px": 154.6014217683423,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P27",
+        "point": [
+          "P27",
+          0.755,
+          0.45
+        ],
+        "distance_px": 154.6014217683423,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      20,
+      25
+    ],
+    "target": "desk5",
+    "event": "scene2_7",
+    "tier": "simple",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P29",
+        "point": [
+          "P29",
+          0.5772321428571429,
+          0.4877232142857143
+        ],
+        "distance_px": 85.53411508613378,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          "P29",
+          0.5401785714285714,
+          0.48660714285714285
+        ],
+        "distance_px": 23.948572298634467,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          "P29",
+          0.5401785714285714,
+          0.48660714285714285
+        ],
+        "distance_px": 23.948572298634467,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      19,
+      24
+    ],
+    "target": "desk8",
+    "event": "scene2_568",
+    "tier": "medium",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.5479553571428571,
+          0.4593638392857142
+        ],
+        "distance_px": 88.45085112812517,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P12",
+        "point": [
+          "P12",
+          0.5491071428571429,
+          0.41517857142857145
+        ],
+        "distance_px": 78.33683717060867,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          "P12",
+          0.5491071428571429,
+          0.41517857142857145
+        ],
+        "distance_px": 78.33683717060867,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      39,
+      41
+    ],
+    "target": "cup",
+    "event": "scene4_room1_98",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          "P04",
+          0.58,
+          0.44
+        ],
+        "distance_px": 38.861168686285296,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P04",
+        "point": [
+          "P04",
+          0.575,
+          0.44
+        ],
+        "distance_px": 30.1157267802913,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P04",
+        "point": [
+          "P04",
+          0.58,
+          0.44
+        ],
+        "distance_px": 38.861168686285296,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          "P04",
+          0.58,
+          0.44
+        ],
+        "distance_px": 38.861168686285296,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      82,
+      84
+    ],
+    "target": "curtain1",
+    "event": "scene4_room1_101",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P40",
+        "point": [
+          "P40",
+          0.6520625,
+          0.36250000000000004
+        ],
+        "distance_px": 140.115359677532,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P41",
+        "point": [
+          "P41",
+          0.65,
+          0.357
+        ],
+        "distance_px": 143.25406990600587,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P41",
+        "point": [
+          "P41",
+          0.65,
+          0.357
+        ],
+        "distance_px": 143.25406990600587,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P41",
+        "point": [
+          "P41",
+          0.65,
+          0.357
+        ],
+        "distance_px": 143.25406990600587,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      46,
+      48
+    ],
+    "target": "broom",
+    "event": "scene4_room2_4",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P47",
+        "point": [
+          "P47",
+          0.208,
+          0.874
+        ],
+        "distance_px": 1033.5583983177128,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P17",
+        "point": [
+          "P17",
+          0.548,
+          0.401
+        ],
+        "distance_px": 190.25707969266801,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P12",
+        "point": [
+          "P12",
+          0.545,
+          0.403
+        ],
+        "distance_px": 181.27445743161667,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P12",
+        "point": [
+          "P12",
+          0.545,
+          0.403
+        ],
+        "distance_px": 181.27445743161667,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      51,
+      53
+    ],
+    "target": "spray_bottle",
+    "event": "scene4_room2_138",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.443,
+          0.46
+        ],
+        "distance_px": 922.396166352894,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.443,
+          0.46
+        ],
+        "distance_px": 922.396166352894,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.688,
+          0.561
+        ],
+        "distance_px": 591.2455814276481,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.443,
+          0.46
+        ],
+        "distance_px": 922.396166352894,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      18,
+      20
+    ],
+    "target": "chair",
+    "event": "scene4_room3_33",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P09",
+        "point": [
+          "P09",
+          0.5,
+          0.47
+        ],
+        "distance_px": 183.01035583067204,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P09",
+        "point": [
+          "P09",
+          0.5,
+          0.47
+        ],
+        "distance_px": 183.01035583067204,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P09",
+        "point": [
+          "P09",
+          0.5,
+          0.47
+        ],
+        "distance_px": 183.01035583067204,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P09",
+        "point": [
+          "P09",
+          0.5,
+          0.47
+        ],
+        "distance_px": 183.01035583067204,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      57,
+      59
+    ],
+    "target": "book",
+    "event": "scene4_room3_121",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.44,
+          0.505
+        ],
+        "distance_px": 91.98554070568971,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.44,
+          0.505
+        ],
+        "distance_px": 91.98554070568971,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.44,
+          0.505
+        ],
+        "distance_px": 91.98554070568971,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.44,
+          0.505
+        ],
+        "distance_px": 91.98554070568971,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      25,
+      27
+    ],
+    "target": "cargo2",
+    "event": "scene1_223",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P33",
+        "point": [
+          "P33",
+          0.6085223214285714,
+          0.47622321428571435
+        ],
+        "distance_px": 73.48278091828521,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P33",
+        "point": [
+          "P33",
+          0.6085223214285714,
+          0.47622321428571435
+        ],
+        "distance_px": 73.48278091828521,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P33",
+        "point": [
+          "P33",
+          0.6085223214285714,
+          0.47622321428571435
+        ],
+        "distance_px": 73.48278091828521,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          "P33",
+          0.6085223214285714,
+          0.47622321428571435
+        ],
+        "distance_px": 73.48278091828521,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      23,
+      25
+    ],
+    "target": "cargo2",
+    "event": "scene1_550",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P08",
+        "point": [
+          "P08",
+          0.583,
+          0.45
+        ],
+        "distance_px": 33.80858521675812,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.595,
+          0.444
+        ],
+        "distance_px": 33.86492210407476,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.595,
+          0.444
+        ],
+        "distance_px": 33.86492210407476,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P11",
+        "point": [
+          "P11",
+          0.595,
+          0.444
+        ],
+        "distance_px": 33.86492210407476,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      22,
+      27
+    ],
+    "target": "desk1",
+    "event": "scene2_359",
+    "tier": "simple",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.4547767857142857,
+          0.4904620535714286
+        ],
+        "distance_px": 141.44832467724686,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.5133928571428571,
+          0.45089285714285715
+        ],
+        "distance_px": 166.20948918752597,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.5133928571428571,
+          0.45089285714285715
+        ],
+        "distance_px": 166.20948918752597,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      53,
+      58
+    ],
+    "target": "desk5",
+    "event": "scene2_601",
+    "tier": "medium",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P50",
+        "point": [
+          "P50",
+          0.4787946428571429,
+          0.1796875
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P42",
+        "point": [
+          "P42",
+          0.5580357142857143,
+          0.47767857142857145
+        ],
+        "distance_px": 46.00561180255504,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P42",
+        "point": [
+          "P42",
+          0.5580357142857143,
+          0.47767857142857145
+        ],
+        "distance_px": 46.00561180255504,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      29,
+      31
+    ],
+    "target": "bucket",
+    "event": "scene4_room2_45",
+    "tier": "simple",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.484,
+          0.632
+        ],
+        "distance_px": 29.080678241104742,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          "P25",
+          0.48,
+          0.638
+        ],
+        "distance_px": 38.029153753080955,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.484,
+          0.638
+        ],
+        "distance_px": 39.31594199788017,
+        "hit100": true
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          "P28",
+          0.484,
+          0.638
+        ],
+        "distance_px": 39.31594199788017,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      61,
+      63
+    ],
+    "target": "bucket",
+    "event": "scene4_room2_176",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P47",
+        "point": [
+          "P47",
+          0.74546875,
+          0.7601964285714287
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P47",
+        "point": [
+          "P47",
+          0.74546875,
+          0.7601964285714287
+        ],
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": "P40",
+        "point": [
+          "P40",
+          0.155,
+          0.688
+        ],
+        "distance_px": 218.12335986234228,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P47",
+        "point": [
+          "P47",
+          0.74546875,
+          0.7601964285714287
+        ],
+        "distance_px": null,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "pronoun",
+    "text": "it",
+    "span": [
+      44,
+      46
+    ],
+    "target": "vase",
+    "event": "scene4_room3_176",
+    "tier": "medium",
+    "routed_as": "pronoun",
+    "antecedent": "m0",
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          "P17",
+          0.2565,
+          0.45599999999999996
+        ],
+        "distance_px": 104.8925760815625,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P12",
+        "point": [
+          "P12",
+          0.47,
+          0.481
+        ],
+        "distance_px": 73.1328509610856,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P34",
+        "point": [
+          "P34",
+          0.05,
+          0.585
+        ],
+        "distance_px": 446.56709061277877,
+        "hit100": false
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P52",
+        "point": [
+          "P52",
+          0.47,
+          0.481
+        ],
+        "distance_px": 768.1749699156463,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      21,
+      26
+    ],
+    "target": "pointA",
+    "event": "scene2_339",
+    "tier": "simple",
+    "routed_as": null,
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": null,
+        "point": null,
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": null,
+        "point": null,
+        "distance_px": null,
+        "hit100": false
+      },
+      "implicit_action_role": {
+        "panel_id": null,
+        "point": null,
+        "distance_px": null,
+        "hit100": false
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      43,
+      48
+    ],
+    "target": "desk3",
+    "event": "scene2_624",
+    "tier": "medium",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.481,
+          0.55
+        ],
+        "distance_px": 135.61751668389337,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.47767857142857145,
+          0.46875
+        ],
+        "distance_px": 34.05002265473817,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.47767857142857145,
+          0.46875
+        ],
+        "distance_px": 34.05002265473817,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      56,
+      61
+    ],
+    "target": "pointA",
+    "event": "scene2_125",
+    "tier": "simple",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P41",
+        "point": [
+          "P41",
+          0.666,
+          0.714
+        ],
+        "distance_px": 443.7974334579546,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.5133928571428571,
+          0.5401785714285714
+        ],
+        "distance_px": 30.71147643108339,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          "P38",
+          0.5133928571428571,
+          0.5401785714285714
+        ],
+        "distance_px": 30.71147643108339,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "destination",
+    "text": "there",
+    "span": [
+      48,
+      53
+    ],
+    "target": "desk8",
+    "event": "scene2_549",
+    "tier": "medium",
+    "routed_as": "destination",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P41",
+        "point": [
+          "P41",
+          0.7360379464285713,
+          0.4904620535714286
+        ],
+        "distance_px": 115.45482929915178,
+        "hit100": false
+      },
+      "implicit_previous": {
+        "panel_id": "P39",
+        "point": [
+          "P39",
+          0.6205357142857143,
+          0.4330357142857143
+        ],
+        "distance_px": 30.44661312006922,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P39",
+        "point": [
+          "P39",
+          0.6205357142857143,
+          0.4330357142857143
+        ],
+        "distance_px": 30.44661312006922,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "modifier",
+    "span": [
+      25,
+      41
+    ],
+    "text": "the bedside lamp",
+    "target": "bedside_lamp",
+    "event": "scene4_room4_154",
+    "tier": "medium",
+    "routed_as": "modifier",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          "P17",
+          0.5244598214285714,
+          0.4994709821428571
+        ],
+        "distance_px": 16.157694465603676,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          "P29",
+          0.5401785714285714,
+          0.48660714285714285
+        ],
+        "distance_px": 63.03477958522291,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          "P29",
+          0.5401785714285714,
+          0.48660714285714285
+        ],
+        "distance_px": 63.03477958522291,
+        "hit100": true
+      }
+    }
+  },
+  {
+    "kind": "modifier",
+    "span": [
+      27,
+      43
+    ],
+    "text": "the bedside lamp",
+    "target": "bedside_lamp",
+    "event": "scene4_room4_84",
+    "tier": "simple",
+    "routed_as": "modifier",
+    "antecedent": null,
+    "outcomes": {
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          "P23",
+          0.5302098214285714,
+          0.46273437500000003
+        ],
+        "distance_px": 17.704979696855908,
+        "hit100": true
+      },
+      "implicit_previous": {
+        "panel_id": "P13",
+        "point": [
+          "P13",
+          0.5580357142857143,
+          0.46875
+        ],
+        "distance_px": 16.297822817320796,
+        "hit100": true
+      },
+      "implicit_action_role": {
+        "panel_id": "P13",
+        "point": [
+          "P13",
+          0.5580357142857143,
+          0.46875
+        ],
+        "distance_px": 16.297822817320796,
+        "hit100": true
+      }
+    }
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room3_48",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "a book",
+        "span": [
+          6,
+          12
+        ],
+        "head": "book",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "a book",
+        "kind": "ordinary",
+        "action_role": "object being fetched",
+        "landmark": "the shelf"
+      },
+      "baseline": {
+        "panel_id": "P33",
+        "point": [
+          0.484,
+          0.476
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P33",
+        "point": [
+          0.484,
+          0.476
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P33",
+        "point": [
+          0.484,
+          0.476
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          0.484,
+          0.476
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the shelf",
+        "span": [
+          18,
+          27
+        ],
+        "head": "shelf",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the shelf",
+        "kind": "ordinary",
+        "action_role": "source of the book",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.454828125,
+          0.4877232142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.454828125,
+          0.4877232142857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.454828125,
+          0.4877232142857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.454828125,
+          0.4877232142857143
+        ]
+      }
+    }
+  ]
+}

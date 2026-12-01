@@ -1,0 +1,146 @@
+{
+  "event": "scene2_125",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the assistant",
+        "span": [
+          5,
+          18
+        ],
+        "head": "assistant",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the assistant nearby",
+        "kind": "ordinary",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P06",
+        "point": [
+          0.5344665178571428,
+          0.47008928571428565
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P06",
+        "point": [
+          0.5344665178571428,
+          0.47008928571428565
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P06",
+        "point": [
+          0.5344665178571428,
+          0.47008928571428565
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P06",
+        "point": [
+          0.5344665178571428,
+          0.47008928571428565
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that chair",
+        "span": [
+          40,
+          50
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P20",
+        "point": [
+          0.581265625,
+          0.5340267857142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P20",
+        "point": [
+          0.581265625,
+          0.5340267857142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P20",
+        "point": [
+          0.581265625,
+          0.5340267857142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          0.581265625,
+          0.5340267857142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "there",
+        "span": [
+          56,
+          61
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the place indicated by 'there' for repositioning the chair",
+        "kind": "destination",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P41",
+        "point": [
+          0.666,
+          0.714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P38",
+        "point": [
+          0.5133928571428571,
+          0.5401785714285714
+        ],
+        "time": 0.27465205522199915,
+        "visual": 0.6791787147521973,
+        "peak": 0.0341383083201899
+      },
+      "implicit_action_role": {
+        "panel_id": "P38",
+        "point": [
+          0.5133928571428571,
+          0.5401785714285714
+        ],
+        "time": 0.27465205522199915,
+        "visual": 0.6791787147521973,
+        "peak": 0.0341383083201899
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P41",
+        "point": [
+          0.666,
+          0.714
+        ]
+      }
+    }
+  ]
+}

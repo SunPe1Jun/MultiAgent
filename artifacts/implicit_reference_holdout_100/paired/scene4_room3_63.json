@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room3_63",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "a book",
+        "span": [
+          8,
+          14
+        ],
+        "head": "book",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "a book",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.4,
+          0.468
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P17",
+        "point": [
+          0.4,
+          0.468
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P17",
+        "point": [
+          0.4,
+          0.468
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P17",
+        "point": [
+          0.4,
+          0.468
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          25,
+          27
+        ],
+        "head": "book",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"a book\". the book",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P27",
+        "point": [
+          0.5076049107142857,
+          0.44296875
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P27",
+        "point": [
+          0.5076049107142857,
+          0.44296875
+        ],
+        "source": "baseline",
+        "visual": 0.18242551386356354,
+        "gaze": 0.9788787364959717,
+        "asr": 0.07794278311315259,
+        "score": 0.6786959530051659,
+        "identity": 0.8354835510253906,
+        "action_role": 0.2689414322376251,
+        "action_score": 0.40463123472869483
+      },
+      "implicit_action_role": {
+        "panel_id": "P27",
+        "point": [
+          0.5076049107142857,
+          0.44296875
+        ],
+        "source": "baseline",
+        "visual": 0.18242551386356354,
+        "gaze": 0.9788787364959717,
+        "asr": 0.07794278311315259,
+        "score": 0.6786959530051659,
+        "identity": 0.8354835510253906,
+        "action_role": 0.2689414322376251,
+        "action_score": 0.40463123472869483
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P27",
+        "point": [
+          0.5076049107142857,
+          0.44296875
+        ],
+        "source": "baseline",
+        "visual": 0.18242551386356354,
+        "gaze": 0.9788787364959717,
+        "asr": 0.07794278311315259,
+        "score": 0.6786959530051659,
+        "identity": 0.8354835510253906,
+        "action_role": 0.2689414322376251,
+        "action_score": 0.40463123472869483
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the right",
+        "span": [
+          31,
+          40
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "direction",
+        "interpretation": "to the right",
+        "kind": "ordinary",
+        "action_role": "destination",
+        "landmark": "m3"
+      },
+      "baseline": {
+        "panel_id": "P33",
+        "point": [
+          0.46964285714285714,
+          0.4408125
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P33",
+        "point": [
+          0.46964285714285714,
+          0.4408125
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P33",
+        "point": [
+          0.46964285714285714,
+          0.4408125
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P33",
+        "point": [
+          0.46964285714285714,
+          0.4408125
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the shelf",
+        "span": [
+          44,
+          53
+        ],
+        "head": "shelf",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the shelf",
+        "kind": "ordinary",
+        "action_role": "landmark for placement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P40",
+        "point": [
+          0.3694888392857143,
+          0.5619151785714286
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P40",
+        "point": [
+          0.3694888392857143,
+          0.5619151785714286
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P40",
+        "point": [
+          0.3694888392857143,
+          0.5619151785714286
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P40",
+        "point": [
+          0.3694888392857143,
+          0.5619151785714286
+        ]
+      }
+    }
+  ]
+}

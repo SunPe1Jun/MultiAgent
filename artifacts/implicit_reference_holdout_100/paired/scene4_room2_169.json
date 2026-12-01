@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room2_169",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the detergent bottle",
+        "span": [
+          8,
+          28
+        ],
+        "head": "detergent bottle",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the detergent bottle",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.565,
+          0.454
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P14",
+        "point": [
+          0.565,
+          0.454
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P14",
+        "point": [
+          0.565,
+          0.454
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.565,
+          0.454
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the label",
+        "span": [
+          41,
+          50
+        ],
+        "head": "label",
+        "antecedent": "m0",
+        "role": "part",
+        "interpretation": "the label on the detergent bottle",
+        "kind": "ordinary",
+        "action_role": "object being inspected",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P32",
+        "point": [
+          0.5757800000000001,
+          0.4633680000000001
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P32",
+        "point": [
+          0.5757800000000001,
+          0.4633680000000001
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P32",
+        "point": [
+          0.5757800000000001,
+          0.4633680000000001
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P32",
+        "point": [
+          0.5757800000000001,
+          0.4633680000000001
+        ]
+      }
+    }
+  ]
+}

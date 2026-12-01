@@ -1,0 +1,140 @@
+{
+  "event": "scene1_495",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the tailgate",
+        "span": [
+          5,
+          17
+        ],
+        "head": "tailgate",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the tailgate of the truck",
+        "kind": "ordinary",
+        "action_role": "part being opened",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P19",
+        "point": [
+          0.4252232142857143,
+          0.5164174107142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P19",
+        "point": [
+          0.4252232142857143,
+          0.5164174107142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P19",
+        "point": [
+          0.4252232142857143,
+          0.5164174107142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P19",
+        "point": [
+          0.4252232142857143,
+          0.5164174107142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "this truck",
+        "span": [
+          21,
+          31
+        ],
+        "head": "truck",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this truck",
+        "kind": "ordinary",
+        "action_role": "entity whose tailgate is opened",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.66721875,
+          0.5162299107142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P17",
+        "point": [
+          0.66721875,
+          0.5162299107142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P17",
+        "point": [
+          0.66721875,
+          0.5162299107142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P17",
+        "point": [
+          0.66721875,
+          0.5162299107142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "this box",
+        "span": [
+          40,
+          48
+        ],
+        "head": "box",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this box",
+        "kind": "ordinary",
+        "action_role": "object being unloaded",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P37",
+        "point": [
+          0.47536830357142856,
+          0.5058035714285714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P37",
+        "point": [
+          0.47536830357142856,
+          0.5058035714285714
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P37",
+        "point": [
+          0.47536830357142856,
+          0.5058035714285714
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P37",
+        "point": [
+          0.47536830357142856,
+          0.5058035714285714
+        ]
+      }
+    }
+  ]
+}

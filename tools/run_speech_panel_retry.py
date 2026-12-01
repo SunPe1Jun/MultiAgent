@@ -8,7 +8,7 @@ from MultiAgent.camera_geometry import project_world
 from MultiAgent.qwen_video_compat import ensure_timestamp_video_rope
 from MultiAgent.telemetry import load_telemetry
 from tools.run_synced_panel_grounding import (
-    COLUMNS, SENSOR_COLUMNS, COORDS, DEFAULT, PRIOR, decode, load, observation, point_response, response, study,
+    COLUMNS, SENSOR_COLUMNS, COORDS, DEFAULT, decode, load, observation, point_response, response, study,
 )
 
 OUT = study.ROOT / '.local-sync/speech_panel_retry_20261119'
@@ -162,6 +162,7 @@ def inspect(runner,qwen,event,mention,panel,context,out=OUT):
 
 
 def main():
+    from tools.probe_dense_video_panels import PRIOR
     events = load(DEFAULT/'observations.json')
     prior = {e['id']:e for e in load(PRIOR)['events']}
     qwen = study.visual().load_qwen_module(study.TRI)

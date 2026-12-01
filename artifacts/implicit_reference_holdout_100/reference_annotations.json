@@ -1,0 +1,431 @@
+{
+  "scene1_124": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        25,
+        27
+      ],
+      "target": "cargo1"
+    }
+  ],
+  "scene4_room1_4": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        46,
+        48
+      ],
+      "target": "cup"
+    }
+  ],
+  "scene4_room1_162": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        36,
+        38
+      ],
+      "target": "cup"
+    }
+  ],
+  "scene4_room2_61": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        25,
+        27
+      ],
+      "target": "mop"
+    }
+  ],
+  "scene4_room3_63": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        25,
+        27
+      ],
+      "target": "book"
+    }
+  ],
+  "scene4_room3_100": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        44,
+        46
+      ],
+      "target": "cushion"
+    }
+  ],
+  "scene4_room4_114": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        40,
+        42
+      ],
+      "target": "pillow"
+    }
+  ],
+  "scene1_5": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        23,
+        25
+      ],
+      "target": "cargo1"
+    }
+  ],
+  "scene4_room1_73": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        25,
+        27
+      ],
+      "target": "cup"
+    }
+  ],
+  "scene4_room1_102": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        20,
+        22
+      ],
+      "target": "rug"
+    }
+  ],
+  "scene4_room2_86": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        28,
+        30
+      ],
+      "target": "basin"
+    }
+  ],
+  "scene4_room3_68": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        27,
+        29
+      ],
+      "target": "vase"
+    }
+  ],
+  "scene4_room3_179": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        25,
+        27
+      ],
+      "target": "book"
+    }
+  ],
+  "scene4_room4_186": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        57,
+        59
+      ],
+      "target": "tissue_roll"
+    }
+  ],
+  "scene1_3": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        26,
+        28
+      ],
+      "target": "cargo1"
+    }
+  ],
+  "scene1_714": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        24,
+        26
+      ],
+      "target": "cargo2"
+    }
+  ],
+  "scene4_room1_98": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        39,
+        41
+      ],
+      "target": "cup"
+    }
+  ],
+  "scene4_room1_101": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        82,
+        84
+      ],
+      "target": "curtain1"
+    }
+  ],
+  "scene4_room2_4": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        46,
+        48
+      ],
+      "target": "broom"
+    }
+  ],
+  "scene4_room2_138": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        51,
+        53
+      ],
+      "target": "spray_bottle"
+    }
+  ],
+  "scene4_room3_33": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        18,
+        20
+      ],
+      "target": "chair"
+    }
+  ],
+  "scene4_room3_121": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        57,
+        59
+      ],
+      "target": "book"
+    }
+  ],
+  "scene1_223": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        25,
+        27
+      ],
+      "target": "cargo2"
+    }
+  ],
+  "scene1_550": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        23,
+        25
+      ],
+      "target": "cargo2"
+    }
+  ],
+  "scene4_room2_45": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        29,
+        31
+      ],
+      "target": "bucket"
+    }
+  ],
+  "scene4_room2_176": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        61,
+        63
+      ],
+      "target": "bucket"
+    }
+  ],
+  "scene4_room3_176": [
+    {
+      "kind": "pronoun",
+      "text": "it",
+      "span": [
+        44,
+        46
+      ],
+      "target": "vase"
+    }
+  ],
+  "scene2_139": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        40,
+        45
+      ],
+      "target": "desk7"
+    }
+  ],
+  "scene2_529": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        48,
+        53
+      ],
+      "target": "desk5"
+    }
+  ],
+  "scene2_37": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        20,
+        25
+      ],
+      "target": "desk3"
+    }
+  ],
+  "scene2_485": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        45,
+        50
+      ],
+      "target": "desk7"
+    }
+  ],
+  "scene2_7": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        20,
+        25
+      ],
+      "target": "desk5"
+    }
+  ],
+  "scene2_568": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        19,
+        24
+      ],
+      "target": "desk8"
+    }
+  ],
+  "scene2_359": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        22,
+        27
+      ],
+      "target": "desk1"
+    }
+  ],
+  "scene2_601": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        53,
+        58
+      ],
+      "target": "desk5"
+    }
+  ],
+  "scene2_339": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        21,
+        26
+      ],
+      "target": "pointA"
+    }
+  ],
+  "scene2_624": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        43,
+        48
+      ],
+      "target": "desk3"
+    }
+  ],
+  "scene2_125": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        56,
+        61
+      ],
+      "target": "pointA"
+    }
+  ],
+  "scene2_549": [
+    {
+      "kind": "destination",
+      "text": "there",
+      "span": [
+        48,
+        53
+      ],
+      "target": "desk8"
+    }
+  ]
+}

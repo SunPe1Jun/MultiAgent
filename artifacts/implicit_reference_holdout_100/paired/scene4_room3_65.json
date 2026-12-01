@@ -1,0 +1,50 @@
+{
+  "event": "scene4_room3_65",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the desk surface",
+        "span": [
+          5,
+          21
+        ],
+        "head": "desk surface",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the desk surface",
+        "kind": "ordinary",
+        "action_role": "object being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P24",
+        "point": [
+          0.49408035714285714,
+          0.5409910714285714
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          0.49408035714285714,
+          0.5409910714285714
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          0.49408035714285714,
+          0.5409910714285714
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P24",
+        "point": [
+          0.49408035714285714,
+          0.5409910714285714
+        ]
+      }
+    }
+  ]
+}

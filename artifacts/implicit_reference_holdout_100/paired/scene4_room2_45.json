@@ -1,0 +1,164 @@
+{
+  "event": "scene4_room2_45",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the bucket",
+        "span": [
+          8,
+          18
+        ],
+        "head": "bucket",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the bucket",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P03",
+        "point": [
+          0.468,
+          0.505
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P03",
+        "point": [
+          0.468,
+          0.505
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P03",
+        "point": [
+          0.468,
+          0.505
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P03",
+        "point": [
+          0.468,
+          0.505
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          29,
+          31
+        ],
+        "head": "bucket",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the bucket\". the bucket",
+        "kind": "pronoun",
+        "action_role": "object being slid",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.484,
+          0.632
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          0.48,
+          0.638
+        ],
+        "source": "antecedent",
+        "visual": 0.43782350420951843,
+        "gaze": 0.12,
+        "asr": 0.04654232980613577,
+        "score": 0.4843658340156542,
+        "identity": 0.9149009585380554,
+        "action_role": 0.9324532747268677,
+        "action_score": 0.9789956045330035
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.484,
+          0.638
+        ],
+        "source": "antecedent",
+        "visual": 0.4073334336280823,
+        "gaze": 0.12,
+        "asr": 0.04107054104238653,
+        "score": 0.4484039746704688,
+        "identity": 0.8670357465744019,
+        "action_role": 0.9399133324623108,
+        "action_score": 0.9809838735046973
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.484,
+          0.638
+        ],
+        "source": "antecedent",
+        "visual": 0.4073334336280823,
+        "gaze": 0.12,
+        "asr": 0.04107054104238653,
+        "score": 0.4484039746704688,
+        "identity": 0.8670357465744019,
+        "action_role": 0.9399133324623108,
+        "action_score": 0.9809838735046973
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the wall",
+        "span": [
+          48,
+          56
+        ],
+        "head": "wall",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the wall",
+        "kind": "ordinary",
+        "action_role": "destination of sliding",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.483,
+          0.637
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.483,
+          0.637
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.483,
+          0.637
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.483,
+          0.637
+        ]
+      }
+    }
+  ]
+}

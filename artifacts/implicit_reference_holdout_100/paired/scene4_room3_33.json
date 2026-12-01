@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room3_33",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the chair",
+        "span": [
+          5,
+          14
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the chair",
+        "kind": "ordinary",
+        "action_role": "object being moved",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P09",
+        "point": [
+          0.5172723214285715,
+          0.4949107142857143
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P09",
+        "point": [
+          0.5172723214285715,
+          0.4949107142857143
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P09",
+        "point": [
+          0.5172723214285715,
+          0.4949107142857143
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P09",
+        "point": [
+          0.5172723214285715,
+          0.4949107142857143
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          18,
+          20
+        ],
+        "head": "chair",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the chair\". the chair",
+        "kind": "pronoun",
+        "action_role": "object being moved",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P09",
+        "point": [
+          0.5,
+          0.47
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P09",
+        "point": [
+          0.5,
+          0.47
+        ],
+        "source": "baseline",
+        "visual": 0.14804719388484955,
+        "gaze": 0.911571741104126,
+        "asr": 0.01473703248792877,
+        "score": 0.5668794578042919,
+        "identity": 0.7981867790222168,
+        "action_role": 0.7310585379600525,
+        "action_score": 0.8904668903835001
+      },
+      "implicit_action_role": {
+        "panel_id": "P09",
+        "point": [
+          0.5,
+          0.47
+        ],
+        "source": "baseline",
+        "visual": 0.14804719388484955,
+        "gaze": 0.911571741104126,
+        "asr": 0.01473703248792877,
+        "score": 0.5668794578042919,
+        "identity": 0.7981867790222168,
+        "action_role": 0.7310585379600525,
+        "action_score": 0.8904668903835001
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P09",
+        "point": [
+          0.5,
+          0.47
+        ],
+        "source": "baseline",
+        "visual": 0.14804719388484955,
+        "gaze": 0.911571741104126,
+        "asr": 0.01473703248792877,
+        "score": 0.5668794578042919,
+        "identity": 0.7981867790222168,
+        "action_role": 0.7310585379600525,
+        "action_score": 0.8904668903835001
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the doorway",
+        "span": [
+          33,
+          44
+        ],
+        "head": "doorway",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the doorway",
+        "kind": "ordinary",
+        "action_role": "destination of movement",
+        "landmark": "room3"
+      },
+      "baseline": {
+        "panel_id": "P31",
+        "point": [
+          0.4535825892857143,
+          0.38558035714285716
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P31",
+        "point": [
+          0.4535825892857143,
+          0.38558035714285716
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P31",
+        "point": [
+          0.4535825892857143,
+          0.38558035714285716
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P31",
+        "point": [
+          0.4535825892857143,
+          0.38558035714285716
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "room3",
+        "span": [
+          48,
+          53
+        ],
+        "head": "room3",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "room3",
+        "kind": "ordinary",
+        "action_role": "region containing the destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P46",
+        "point": [
+          0.5610044642857144,
+          0.91015625
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P46",
+        "point": [
+          0.5610044642857144,
+          0.91015625
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P46",
+        "point": [
+          0.5610044642857144,
+          0.91015625
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P46",
+        "point": [
+          0.5610044642857144,
+          0.91015625
+        ]
+      }
+    }
+  ]
+}

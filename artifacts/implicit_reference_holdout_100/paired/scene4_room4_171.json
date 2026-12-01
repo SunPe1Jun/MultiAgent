@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room4_171",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the nightstand’s top surface",
+        "span": [
+          5,
+          33
+        ],
+        "head": "surface",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the top surface of the nightstand",
+        "kind": "modifier",
+        "action_role": "object being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P07",
+        "point": [
+          0.49828125,
+          0.44255357142857144
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P15",
+        "point": [
+          0.53125,
+          0.46875
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P15",
+        "point": [
+          0.53125,
+          0.46875
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P07",
+        "point": [
+          0.49828125,
+          0.44255357142857144
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the bedside lamp base",
+        "span": [
+          46,
+          67
+        ],
+        "head": "base",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the base of the bedside lamp",
+        "kind": "modifier",
+        "action_role": "object being inspected",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.5305133928571428,
+          0.45015625
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P29",
+        "point": [
+          0.5401785714285714,
+          0.46875
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P29",
+        "point": [
+          0.5401785714285714,
+          0.46875
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.5305133928571428,
+          0.45015625
+        ]
+      }
+    }
+  ]
+}

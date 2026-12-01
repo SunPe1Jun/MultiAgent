@@ -1,0 +1,215 @@
+{
+  "event": "scene4_room4_186",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the tissue roll",
+        "span": [
+          8,
+          23
+        ],
+        "head": "tissue roll",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the tissue roll",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P07",
+        "point": [
+          0.500685,
+          0.510845
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P07",
+        "point": [
+          0.500685,
+          0.510845
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P07",
+        "point": [
+          0.500685,
+          0.510845
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P07",
+        "point": [
+          0.500685,
+          0.510845
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the kitchen table",
+        "span": [
+          29,
+          46
+        ],
+        "head": "kitchen table",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the kitchen table",
+        "kind": "ordinary",
+        "action_role": "source of the tissue roll",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.515,
+          0.505
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P14",
+        "point": [
+          0.515,
+          0.505
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P14",
+        "point": [
+          0.515,
+          0.505
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.515,
+          0.505
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "it",
+        "span": [
+          57,
+          59
+        ],
+        "head": "tissue roll",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the tissue roll\". the tissue roll",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P23",
+        "point": [
+          0.53,
+          0.517
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P23",
+        "point": [
+          0.53,
+          0.517
+        ],
+        "source": "baseline",
+        "visual": 0.13296423852443695,
+        "gaze": 0.9121896028518677,
+        "asr": 0.03367836637814296,
+        "score": 0.5708732016212104,
+        "identity": 0.3775406777858734,
+        "action_role": 0.3775406777858734,
+        "action_score": 0.48598999406292037
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.595,
+          0.688
+        ],
+        "source": "antecedent",
+        "visual": 0.13296423852443695,
+        "gaze": 0.0,
+        "asr": 0.07115543276683342,
+        "score": -0.7550384378280779,
+        "identity": 0.6791787147521973,
+        "action_role": 0.7310585379600525,
+        "action_score": 0.8022139707268859
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          0.525,
+          0.505
+        ],
+        "source": "antecedent",
+        "visual": 0.13296423852443695,
+        "gaze": 0.9707983136177063,
+        "asr": 0.0011509231953385549,
+        "score": 0.5507867099308329,
+        "identity": 0.3775406777858734,
+        "action_role": 0.4687906503677368,
+        "action_score": 0.56965314725623
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the window",
+        "span": [
+          65,
+          75
+        ],
+        "head": "window",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the window",
+        "kind": "destination",
+        "action_role": "destination of the tissue roll",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P47",
+        "point": [
+          0.115,
+          0.895
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P39",
+        "point": [
+          0.5223214285714286,
+          0.46875
+        ],
+        "time": 0.26695967540918625,
+        "visual": 0.11920291930437088,
+        "peak": null
+      },
+      "implicit_action_role": {
+        "panel_id": "P39",
+        "point": [
+          0.5223214285714286,
+          0.46875
+        ],
+        "time": 0.26695967540918625,
+        "visual": 0.11920291930437088,
+        "peak": null
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P47",
+        "point": [
+          0.115,
+          0.895
+        ]
+      }
+    }
+  ]
+}

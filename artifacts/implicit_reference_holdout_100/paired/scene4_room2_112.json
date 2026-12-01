@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room2_112",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the washing machine door rim",
+        "span": [
+          5,
+          33
+        ],
+        "head": "door rim",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the rim of the washing machine door",
+        "kind": "modifier",
+        "action_role": "object being wiped",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          0.548,
+          0.484
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P08",
+        "point": [
+          0.0605,
+          0.344
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P08",
+        "point": [
+          0.0605,
+          0.344
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          0.548,
+          0.484
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the seal",
+        "span": [
+          46,
+          54
+        ],
+        "head": "seal",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the seal of the washing machine door",
+        "kind": "ordinary",
+        "action_role": "object being inspected",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P37",
+        "point": [
+          0.535,
+          0.474
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P37",
+        "point": [
+          0.535,
+          0.474
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P37",
+        "point": [
+          0.535,
+          0.474
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P37",
+        "point": [
+          0.535,
+          0.474
+        ]
+      }
+    }
+  ]
+}

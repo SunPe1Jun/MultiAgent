@@ -1,0 +1,140 @@
+{
+  "event": "scene2_214",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "fellow",
+        "span": [
+          13,
+          19
+        ],
+        "head": "fellow",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the fellow",
+        "kind": "ordinary",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P06",
+        "point": [
+          0.6003125,
+          0.47885044642857144
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P06",
+        "point": [
+          0.6003125,
+          0.47885044642857144
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P06",
+        "point": [
+          0.6003125,
+          0.47885044642857144
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P06",
+        "point": [
+          0.6003125,
+          0.47885044642857144
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that desk",
+        "span": [
+          29,
+          38
+        ],
+        "head": "desk",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that desk",
+        "kind": "ordinary",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P27",
+        "point": [
+          0.4948,
+          0.5105500000000001
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P27",
+        "point": [
+          0.4948,
+          0.5105500000000001
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P27",
+        "point": [
+          0.4948,
+          0.5105500000000001
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P27",
+        "point": [
+          0.4948,
+          0.5105500000000001
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "clutter",
+        "span": [
+          43,
+          50
+        ],
+        "head": "clutter",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "clutter",
+        "kind": "ordinary",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P36",
+        "point": [
+          0.524,
+          0.524
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P36",
+        "point": [
+          0.524,
+          0.524
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P36",
+        "point": [
+          0.524,
+          0.524
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P36",
+        "point": [
+          0.524,
+          0.524
+        ]
+      }
+    }
+  ]
+}

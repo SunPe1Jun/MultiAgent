@@ -1,0 +1,119 @@
+{
+  "event": "scene1_5",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "this box",
+        "span": [
+          5,
+          13
+        ],
+        "head": "box",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "this box",
+        "kind": "ordinary",
+        "action_role": "object being taken",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.477525,
+          0.43173
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.477525,
+          0.43173
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.477525,
+          0.43173
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.477525,
+          0.43173
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          23,
+          25
+        ],
+        "head": "box",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"this box\". the box",
+        "kind": "pronoun",
+        "action_role": "object being held steady",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P51",
+        "point": [
+          0.547,
+          0.573
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P51",
+        "point": [
+          0.542,
+          0.575
+        ],
+        "source": "antecedent",
+        "visual": 0.09534946084022522,
+        "gaze": 0.3116341829299927,
+        "asr": 0.02837192261398851,
+        "score": 0.31357002681344803,
+        "identity": 0.9046505093574524,
+        "action_role": 0.7549149990081787,
+        "action_score": 0.8194538013762993
+      },
+      "implicit_action_role": {
+        "panel_id": "P25",
+        "point": [
+          0.948,
+          0.47
+        ],
+        "source": "antecedent",
+        "visual": 0.2018132209777832,
+        "gaze": 0.0,
+        "asr": -0.003872201105906276,
+        "score": -0.7612170892474713,
+        "identity": 0.9796676635742188,
+        "action_role": 0.851952850818634,
+        "action_score": 0.8480806497127278
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P51",
+        "point": [
+          0.547,
+          0.573
+        ],
+        "source": "baseline",
+        "visual": 0.10669060051441193,
+        "gaze": 0.31421881914138794,
+        "asr": 0.02837192261398851,
+        "score": 0.3265578263288986,
+        "identity": 0.8670357465744019,
+        "action_role": 0.7772998809814453,
+        "action_score": 0.8434133698461732
+      }
+    }
+  ]
+}

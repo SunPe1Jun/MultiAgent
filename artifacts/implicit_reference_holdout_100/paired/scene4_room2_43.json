@@ -1,0 +1,101 @@
+{
+  "event": "scene4_room2_43",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the ceiling lights",
+        "span": [
+          8,
+          26
+        ],
+        "head": "ceiling lights",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the ceiling lights",
+        "kind": "ordinary",
+        "action_role": "object being turned on",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P01",
+        "point": [
+          0.528,
+          0.365
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P01",
+        "point": [
+          0.528,
+          0.365
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P01",
+        "point": [
+          0.528,
+          0.365
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P01",
+        "point": [
+          0.528,
+          0.365
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "above the sink area",
+        "span": [
+          27,
+          46
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the area above the sink",
+        "kind": "destination",
+        "action_role": "location of the ceiling lights",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P08",
+        "point": [
+          0.524,
+          0.365
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P24",
+        "point": [
+          0.5580357142857143,
+          0.5491071428571429
+        ],
+        "time": 0.02200066298971927,
+        "visual": 0.08509904146194458,
+        "peak": null
+      },
+      "implicit_action_role": {
+        "panel_id": "P24",
+        "point": [
+          0.5580357142857143,
+          0.5491071428571429
+        ],
+        "time": 0.02200066298971927,
+        "visual": 0.08509904146194458,
+        "peak": null
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P08",
+        "point": [
+          0.524,
+          0.365
+        ]
+      }
+    }
+  ]
+}

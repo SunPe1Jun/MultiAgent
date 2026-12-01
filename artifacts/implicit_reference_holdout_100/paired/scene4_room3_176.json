@@ -1,0 +1,215 @@
+{
+  "event": "scene4_room3_176",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the vase",
+        "span": [
+          8,
+          16
+        ],
+        "head": "vase",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the vase",
+        "kind": "ordinary",
+        "action_role": "object being picked up",
+        "landmark": "the cabinet"
+      },
+      "baseline": {
+        "panel_id": "P04",
+        "point": [
+          0.47862723214285713,
+          0.4921517857142857
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P04",
+        "point": [
+          0.47862723214285713,
+          0.4921517857142857
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P04",
+        "point": [
+          0.47862723214285713,
+          0.4921517857142857
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P04",
+        "point": [
+          0.47862723214285713,
+          0.4921517857142857
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the cabinet",
+        "span": [
+          22,
+          33
+        ],
+        "head": "cabinet",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the cabinet",
+        "kind": "ordinary",
+        "action_role": "source of the vase",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.501,
+          0.484
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P14",
+        "point": [
+          0.501,
+          0.484
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P14",
+        "point": [
+          0.501,
+          0.484
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.501,
+          0.484
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "it",
+        "span": [
+          44,
+          46
+        ],
+        "head": "vase",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the vase\". the vase",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": "the table's left side"
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.2565,
+          0.45599999999999996
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P12",
+        "point": [
+          0.47,
+          0.481
+        ],
+        "source": "antecedent",
+        "visual": 0.16451644897460938,
+        "gaze": 0.5430004000663757,
+        "asr": -0.03398679671770246,
+        "score": 0.4311615395919196,
+        "identity": 0.7549149990081787,
+        "action_role": 0.16451644897460938,
+        "action_score": 0.14792728319034673
+      },
+      "implicit_action_role": {
+        "panel_id": "P34",
+        "point": [
+          0.05,
+          0.585
+        ],
+        "source": "antecedent",
+        "visual": 0.0534033328294754,
+        "gaze": 0.0,
+        "asr": 0.052051726453871426,
+        "score": -0.8537030498360014,
+        "identity": 0.4687906503677368,
+        "action_role": 0.24508501589298248,
+        "action_score": 0.2971367423468539
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P52",
+        "point": [
+          0.47,
+          0.481
+        ],
+        "source": "antecedent",
+        "visual": 0.04742587357759476,
+        "gaze": 0.797753095626831,
+        "asr": -0.061543769170044754,
+        "score": 0.36333437154287807,
+        "identity": 0.3486451506614685,
+        "action_role": 0.13296423852443695,
+        "action_score": 0.09394970042129257
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the table’s left side",
+        "span": [
+          50,
+          71
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the left side of the table",
+        "kind": "destination",
+        "action_role": "destination of placement",
+        "landmark": "the table"
+      },
+      "baseline": {
+        "panel_id": "P40",
+        "point": [
+          0.61,
+          0.55
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P35",
+        "point": [
+          0.5401785714285714,
+          0.5223214285714286
+        ],
+        "time": 0.07220579858491813,
+        "visual": 0.3775406777858734,
+        "peak": 0.03432186972349882
+      },
+      "implicit_action_role": {
+        "panel_id": "P35",
+        "point": [
+          0.5401785714285714,
+          0.5223214285714286
+        ],
+        "time": 0.07220579858491813,
+        "visual": 0.3775406777858734,
+        "peak": 0.03432186972349882
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P40",
+        "point": [
+          0.61,
+          0.55
+        ]
+      }
+    }
+  ]
+}

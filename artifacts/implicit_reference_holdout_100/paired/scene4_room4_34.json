@@ -1,0 +1,95 @@
+{
+  "event": "scene4_room4_34",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the vase",
+        "span": [
+          6,
+          14
+        ],
+        "head": "vase",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the vase",
+        "kind": "ordinary",
+        "action_role": "object being placed",
+        "landmark": "the nightstand"
+      },
+      "baseline": {
+        "panel_id": "P28",
+        "point": [
+          0.5503348214285715,
+          0.45753571428571427
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P28",
+        "point": [
+          0.5503348214285715,
+          0.45753571428571427
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P28",
+        "point": [
+          0.5503348214285715,
+          0.45753571428571427
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P28",
+        "point": [
+          0.5503348214285715,
+          0.45753571428571427
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the nightstand",
+        "span": [
+          18,
+          32
+        ],
+        "head": "nightstand",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the nightstand",
+        "kind": "ordinary",
+        "action_role": "destination of placement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P32",
+        "point": [
+          0.5262566964285714,
+          0.45723214285714286
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P32",
+        "point": [
+          0.5262566964285714,
+          0.45723214285714286
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P32",
+        "point": [
+          0.5262566964285714,
+          0.45723214285714286
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P32",
+        "point": [
+          0.5262566964285714,
+          0.45723214285714286
+        ]
+      }
+    }
+  ]
+}

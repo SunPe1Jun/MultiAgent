@@ -1,0 +1,191 @@
+{
+  "event": "scene4_room3_149",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the cushion",
+        "span": [
+          5,
+          16
+        ],
+        "head": "cushion",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the cushion",
+        "kind": "ordinary",
+        "action_role": "object being moved",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P07",
+        "point": [
+          0.508,
+          0.484
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P07",
+        "point": [
+          0.508,
+          0.484
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P07",
+        "point": [
+          0.508,
+          0.484
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P07",
+        "point": [
+          0.508,
+          0.484
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the sofa",
+        "span": [
+          22,
+          30
+        ],
+        "head": "sofa",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the sofa",
+        "kind": "ordinary",
+        "action_role": "source of movement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P09",
+        "point": [
+          0.505,
+          0.481
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P09",
+        "point": [
+          0.505,
+          0.481
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P09",
+        "point": [
+          0.505,
+          0.481
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P09",
+        "point": [
+          0.505,
+          0.481
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the area",
+        "span": [
+          34,
+          42
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the area near the dining table",
+        "kind": "destination",
+        "action_role": "destination of movement",
+        "landmark": "m3"
+      },
+      "baseline": {
+        "panel_id": "P17",
+        "point": [
+          0.658439,
+          0.5469075
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P25",
+        "point": [
+          0.5133928571428571,
+          0.4955357142857143
+        ],
+        "time": 0.16982496487128224,
+        "visual": 0.3486451506614685,
+        "peak": 0.037679241970181465
+      },
+      "implicit_action_role": {
+        "panel_id": "P25",
+        "point": [
+          0.5133928571428571,
+          0.4955357142857143
+        ],
+        "time": 0.16982496487128224,
+        "visual": 0.3486451506614685,
+        "peak": 0.037679241970181465
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P17",
+        "point": [
+          0.658439,
+          0.5469075
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the dining table",
+        "span": [
+          48,
+          64
+        ],
+        "head": "dining table",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the dining table",
+        "kind": "ordinary",
+        "action_role": "reference point for destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P39",
+        "point": [
+          0.6293102678571428,
+          0.7031428571428571
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P39",
+        "point": [
+          0.6293102678571428,
+          0.7031428571428571
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P39",
+        "point": [
+          0.6293102678571428,
+          0.7031428571428571
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P39",
+        "point": [
+          0.6293102678571428,
+          0.7031428571428571
+        ]
+      }
+    }
+  ]
+}

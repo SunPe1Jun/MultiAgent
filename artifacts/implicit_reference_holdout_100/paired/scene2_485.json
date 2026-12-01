@@ -1,0 +1,191 @@
+{
+  "event": "scene2_485",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that colleague",
+        "span": [
+          5,
+          19
+        ],
+        "head": "colleague",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that colleague",
+        "kind": "ordinary",
+        "action_role": "recipient",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P14",
+        "point": [
+          0.47,
+          0.427
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P14",
+        "point": [
+          0.47,
+          0.427
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P14",
+        "point": [
+          0.47,
+          0.427
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P14",
+        "point": [
+          0.47,
+          0.427
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "that chair",
+        "span": [
+          29,
+          39
+        ],
+        "head": "chair",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that chair",
+        "kind": "ordinary",
+        "action_role": "object being slid",
+        "landmark": "there"
+      },
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          0.602109375,
+          0.43044642857142856
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          0.602109375,
+          0.43044642857142856
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          0.602109375,
+          0.43044642857142856
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          0.602109375,
+          0.43044642857142856
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "there",
+        "span": [
+          45,
+          50
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the place indicated by 'there'",
+        "kind": "destination",
+        "action_role": "destination",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P32",
+        "point": [
+          0.6755580357142857,
+          0.48515178571428574
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P30",
+        "point": [
+          0.6205357142857143,
+          0.48660714285714285
+        ],
+        "time": 0.2618565394002632,
+        "visual": 0.562176525592804,
+        "peak": 0.03386242055027531
+      },
+      "implicit_action_role": {
+        "panel_id": "P30",
+        "point": [
+          0.6205357142857143,
+          0.48660714285714285
+        ],
+        "time": 0.2618565394002632,
+        "visual": 0.562176525592804,
+        "peak": 0.03386242055027531
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P32",
+        "point": [
+          0.6755580357142857,
+          0.48515178571428574
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "that lamp",
+        "span": [
+          64,
+          73
+        ],
+        "head": "lamp",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that lamp",
+        "kind": "ordinary",
+        "action_role": "object being adjusted",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P42",
+        "point": [
+          0.4794315,
+          0.48583800000000005
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P42",
+        "point": [
+          0.4794315,
+          0.48583800000000005
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P42",
+        "point": [
+          0.4794315,
+          0.48583800000000005
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P42",
+        "point": [
+          0.4794315,
+          0.48583800000000005
+        ]
+      }
+    }
+  ]
+}

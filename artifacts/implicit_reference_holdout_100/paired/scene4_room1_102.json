@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room1_102",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the rug",
+        "span": [
+          5,
+          12
+        ],
+        "head": "rug",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the rug",
+        "kind": "ordinary",
+        "action_role": "object being folded",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P07",
+        "point": [
+          0.514398,
+          0.5451550000000001
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P07",
+        "point": [
+          0.514398,
+          0.5451550000000001
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P07",
+        "point": [
+          0.514398,
+          0.5451550000000001
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P07",
+        "point": [
+          0.514398,
+          0.5451550000000001
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "it",
+        "span": [
+          20,
+          22
+        ],
+        "head": "rug",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the rug\". the rug",
+        "kind": "pronoun",
+        "action_role": "object being placed",
+        "landmark": "m2"
+      },
+      "baseline": {
+        "panel_id": "P11",
+        "point": [
+          0.49449999999999994,
+          0.5449999999999999
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P11",
+        "point": [
+          0.49449999999999994,
+          0.5449999999999999
+        ],
+        "source": "baseline",
+        "visual": 0.3775406777858734,
+        "gaze": 0.7427976727485657,
+        "asr": 0.0037419383110128632,
+        "score": 0.7444783175013101,
+        "identity": 0.9626730680465698,
+        "action_role": 0.8175744414329529,
+        "action_score": 0.9486122445997537
+      },
+      "implicit_action_role": {
+        "panel_id": "P20",
+        "point": [
+          0.398,
+          0.595
+        ],
+        "source": "antecedent",
+        "visual": 0.22270014882087708,
+        "gaze": 0.0,
+        "asr": 0.08206506543839534,
+        "score": -0.6543928948600759,
+        "identity": 0.970687747001648,
+        "action_role": 0.8670357465744019,
+        "action_score": 0.9491008120127972
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P11",
+        "point": [
+          0.49449999999999994,
+          0.5449999999999999
+        ],
+        "source": "baseline",
+        "visual": 0.3775406777858734,
+        "gaze": 0.7427976727485657,
+        "asr": 0.0037419383110128632,
+        "score": 0.7444783175013101,
+        "identity": 0.9626730680465698,
+        "action_role": 0.8175744414329529,
+        "action_score": 0.9486122445997537
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the armchair",
+        "span": [
+          26,
+          38
+        ],
+        "head": "armchair",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the armchair",
+        "kind": "ordinary",
+        "action_role": "destination of placement",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P21",
+        "point": [
+          0.5430915178571429,
+          0.49090178571428567
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P21",
+        "point": [
+          0.5430915178571429,
+          0.49090178571428567
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P21",
+        "point": [
+          0.5430915178571429,
+          0.49090178571428567
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P21",
+        "point": [
+          0.5430915178571429,
+          0.49090178571428567
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "the table surface",
+        "span": [
+          49,
+          66
+        ],
+        "head": "table surface",
+        "antecedent": null,
+        "role": "destination",
+        "interpretation": "the table surface",
+        "kind": "ordinary",
+        "action_role": "destination of wiping",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P39",
+        "point": [
+          0.5160825892857144,
+          0.43188392857142854
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P39",
+        "point": [
+          0.5160825892857144,
+          0.43188392857142854
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P39",
+        "point": [
+          0.5160825892857144,
+          0.43188392857142854
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P39",
+        "point": [
+          0.5160825892857144,
+          0.43188392857142854
+        ]
+      }
+    }
+  ]
+}

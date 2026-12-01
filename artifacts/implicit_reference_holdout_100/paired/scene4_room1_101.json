@@ -1,0 +1,209 @@
+{
+  "event": "scene4_room1_101",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "the curtain",
+        "span": [
+          5,
+          16
+        ],
+        "head": "curtain",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "the curtain",
+        "kind": "ordinary",
+        "action_role": "object being opened",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P20",
+        "point": [
+          0.598,
+          0.444
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P20",
+        "point": [
+          0.598,
+          0.444
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P20",
+        "point": [
+          0.598,
+          0.444
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          0.598,
+          0.444
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "halfway",
+        "span": [
+          17,
+          24
+        ],
+        "head": null,
+        "antecedent": null,
+        "role": "direction",
+        "interpretation": "halfway",
+        "kind": "ordinary",
+        "action_role": "extent of opening",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P18",
+        "point": [
+          0.618,
+          0.428
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P18",
+        "point": [
+          0.618,
+          0.428
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P18",
+        "point": [
+          0.618,
+          0.428
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P18",
+        "point": [
+          0.618,
+          0.428
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the window",
+        "span": [
+          42,
+          52
+        ],
+        "head": "window",
+        "antecedent": null,
+        "role": "region",
+        "interpretation": "the window",
+        "kind": "ordinary",
+        "action_role": "region being looked outside of",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P34",
+        "point": [
+          0.573,
+          0.407
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P34",
+        "point": [
+          0.573,
+          0.407
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P34",
+        "point": [
+          0.573,
+          0.407
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P34",
+        "point": [
+          0.573,
+          0.407
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m3",
+        "text": "it",
+        "span": [
+          82,
+          84
+        ],
+        "head": "curtain",
+        "antecedent": "m0",
+        "role": "entity",
+        "interpretation": "The same entity as the earlier expression \"the curtain\". the curtain",
+        "kind": "pronoun",
+        "action_role": "object being closed",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P40",
+        "point": [
+          0.6520625,
+          0.36250000000000004
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P41",
+        "point": [
+          0.65,
+          0.357
+        ],
+        "source": "antecedent",
+        "visual": 0.3208213150501251,
+        "gaze": 0.04477646201848984,
+        "asr": 0.11388657976531898,
+        "score": 0.24030379155323517,
+        "identity": 0.8670357465744019,
+        "action_role": 0.8670357465744019,
+        "action_score": 0.9809223263397209
+      },
+      "implicit_action_role": {
+        "panel_id": "P41",
+        "point": [
+          0.65,
+          0.357
+        ],
+        "source": "antecedent",
+        "visual": 0.3208213150501251,
+        "gaze": 0.04477646201848984,
+        "asr": 0.11388657976531898,
+        "score": 0.24030379155323517,
+        "identity": 0.8670357465744019,
+        "action_role": 0.8670357465744019,
+        "action_score": 0.9809223263397209
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P41",
+        "point": [
+          0.65,
+          0.357
+        ],
+        "source": "antecedent",
+        "visual": 0.3208213150501251,
+        "gaze": 0.04477646201848984,
+        "asr": 0.11388657976531898,
+        "score": 0.24030379155323517,
+        "identity": 0.8670357465744019,
+        "action_role": 0.8670357465744019,
+        "action_score": 0.9809223263397209
+      }
+    }
+  ]
+}

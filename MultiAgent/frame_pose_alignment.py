@@ -110,7 +110,7 @@ def track_pts_features(video, ffmpeg, ffprobe, config):
                 desired_pairs.add((a, b))
                 requested.update((a, b))
     command = [ffmpeg, '-v', 'error', '-threads', '2', '-i', str(video), '-map', '0:v:0',
-               '-an', '-sn', '-vf', f'scale={width}:{height},format=gray', '-fps_mode', 'passthrough',
+               '-an', '-sn', '-vf', f'scale={width}:{height},format=gray', '-vsync', '0',
                '-threads', '1', '-f', 'rawvideo', 'pipe:1']
     proc = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     frames, index = {}, 0

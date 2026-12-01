@@ -18,7 +18,6 @@ from MultiAgent.projected2d_attention_study import save_json, sha_file
 from MultiAgent.visual_input_trace import tensor_record
 from MultiAgent.referent_rgb_selection import temporal_search
 from tools import iterate_original2d_visual as study
-from tools.run_original2d_temporal_collision import ask
 
 PRIOR = study.ROOT / '.local-sync/referent_rgb_expansion32_20261109_repaired/manifest.json'
 LANGUAGE_FIELDS = ('mention_id', 'text', 'span', 'object_type', 'kind', 'role', 'component',
@@ -186,6 +185,7 @@ def validate_decision(decision,mention,metas):
 
 
 def infer(out):
+    from tools.run_original2d_temporal_collision import ask
     study.check(out)
     wrapper=study.visual(); q=wrapper.load_qwen_module(study.TRI)
     runner=q.LocalQwen3VLRunner(str(study.MODEL),'bfloat16',False,1024,True,'image',1,None,None,'debug');runner.load()

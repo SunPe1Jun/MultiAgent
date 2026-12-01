@@ -1,0 +1,140 @@
+{
+  "event": "scene4_room3_178",
+  "results": [
+    {
+      "mention": {
+        "mention_id": "m0",
+        "text": "that person",
+        "span": [
+          4,
+          15
+        ],
+        "head": "person",
+        "antecedent": null,
+        "role": "entity",
+        "interpretation": "that person",
+        "kind": "unresolved_pronoun",
+        "action_role": "agent",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P01",
+        "point": [
+          0.490375,
+          0.45477232142857144
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P01",
+        "point": [
+          0.490375,
+          0.45477232142857144
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P01",
+        "point": [
+          0.490375,
+          0.45477232142857144
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P01",
+        "point": [
+          0.490375,
+          0.45477232142857144
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m1",
+        "text": "the stove front",
+        "span": [
+          24,
+          39
+        ],
+        "head": "stove",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the front of the stove",
+        "kind": "modifier",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P20",
+        "point": [
+          0.489,
+          0.484
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P20",
+        "point": [
+          0.4955357142857143,
+          0.5133928571428571
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P20",
+        "point": [
+          0.4955357142857143,
+          0.5133928571428571
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P20",
+        "point": [
+          0.489,
+          0.484
+        ]
+      }
+    },
+    {
+      "mention": {
+        "mention_id": "m2",
+        "text": "the lower edge",
+        "span": [
+          50,
+          64
+        ],
+        "head": "edge",
+        "antecedent": null,
+        "role": "part",
+        "interpretation": "the lower edge",
+        "kind": "modifier",
+        "action_role": "object",
+        "landmark": null
+      },
+      "baseline": {
+        "panel_id": "P30",
+        "point": [
+          0.49048660714285713,
+          0.5266160714285715
+        ]
+      },
+      "implicit_previous": {
+        "panel_id": "P47",
+        "point": [
+          0.4955357142857143,
+          0.6383928571428571
+        ]
+      },
+      "implicit_action_role": {
+        "panel_id": "P47",
+        "point": [
+          0.4955357142857143,
+          0.6383928571428571
+        ]
+      },
+      "action_role_original_gaze": {
+        "panel_id": "P30",
+        "point": [
+          0.49048660714285713,
+          0.5266160714285715
+        ]
+      }
+    }
+  ]
+}
