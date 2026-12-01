@@ -2,17 +2,13 @@
 
 本仓库归档 VR-TriRef 多模态指代实验代码、可复现实验入口、关键结果和旧版 TriModal-Referring 实验流程，并保留选定实验的冻结响应与评分文字记录。仓库不包含视频、模型权重、逐帧图片缓存或私钥；外部数据需按 [环境与数据说明](docs/ENVIRONMENT_AND_DATA_zh.md) 单独准备。
 
-## 当前 2D 实验进展（2026-11-23）
-
-HEAT_CROP 已完成 32 条开发交互，Scene 1 的 800 条已完成输入重建。Frame-First 已完成 200 条跨场景交互的定位与重试，固定最终帧的单帧复验待运行。[流程、结果与下一轮起点](docs/PROGRESS_20261123_zh.md)
-
 ## 当前隐式指代多帧方法（2026-12-01）
 
 当前方法固定使用 56 帧，为每个指代独立建立 ASR 时间范围和 gaze 片段，再进行候选点、先行词、动作角色与修饰语复核。100 条独立样本的 baseline Point@100 F1 为 48.82%，`implicit_previous` 为 50.79%。方法入口、依赖和审计结果见 [隐式指代多帧方法与 100 条样本结果](docs/IMPLICIT_REFERENCE_METHOD_AND_RESULTS_20261201_zh.md)。
 
-```bash
-python -m tools.run_implicit_holdout_100 --out /path/to/implicit_reference_holdout_100 --score-only
-```
+## 2D 实验进展（2026-11-23）
+
+HEAT_CROP 已完成 32 条开发交互，Scene 1 的 800 条已完成输入重建。Frame-First 已完成 200 条跨场景交互的定位与重试，固定最终帧的单帧复验待运行。[流程、结果与下一轮起点](docs/PROGRESS_20261123_zh.md)
 
 ## 历史进展（2026-11）
 

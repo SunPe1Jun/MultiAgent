@@ -5,7 +5,7 @@
 - `protocol.json` 固定样本、分层和评估设置
 - `paired/` 保存每条记录的 baseline、先行词复核和动作角色复核输出
 - `summary.json` 保存官方 Point@100 F1、scene、difficulty 和路由统计
-- `reference_audit.json` 保存人工指代审计结果
+- `reference_audit.json` 保存逐指代目标审计结果，涵盖人工标注与通过名称匹配确认的目标
 - `reference_annotations.json` 保存人工审计标注
 - `duplicate_points.json` 保存重复报点审计
 
