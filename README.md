@@ -2,6 +2,12 @@
 
 本仓库归档 VR-TriRef 多模态指代实验代码、可复现实验入口、关键结果和旧版 TriModal-Referring 实验流程，并保留选定实验的冻结响应与评分文字记录。仓库不包含视频、模型权重、逐帧图片缓存或私钥；外部数据需按 [环境与数据说明](docs/ENVIRONMENT_AND_DATA_zh.md) 单独准备。
 
+## 动态 VR 指代理解研究概述（2026-12-10）
+
+研究动机、论文主线、当前多模态流程和逐指代 Point@100 口径见[动态第一人称 VR 交互中的多模态指代理解](docs/VR_REFERRING_GROUNDING_OVERVIEW_zh.md)。
+
+当前 100 条开发录制上效果最好的方法为 `region_anchor`，自身目标命中 149/280（53.21%）。流程与结果、消融及复现入口见[目标区域与 gaze 热图的配对实验](docs/SEMANTIC_REGION_OVERLAP_20261202_zh.md)。该数字来自开发集，不代表五场景总体性能。
+
 ## 当前隐式指代多帧方法（2026-12-01）
 
 当前方法固定使用 56 帧，为每个指代独立建立 ASR 时间范围和 gaze 片段，再进行候选点、先行词、动作角色与修饰语复核。100 条独立样本的 baseline Point@100 F1 为 48.82%，`implicit_previous` 为 50.79%。方法入口、依赖和审计结果见 [隐式指代多帧方法与 100 条样本结果](docs/IMPLICIT_REFERENCE_METHOD_AND_RESULTS_20261201_zh.md)。
