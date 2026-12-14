@@ -4,7 +4,7 @@
 
 ## 动态 VR 指代理解研究概述（2026-12-10）
 
-研究动机、论文主线、当前多模态流程和逐指代 Point@100 口径见[动态第一人称 VR 交互中的多模态指代理解](docs/VR_REFERRING_GROUNDING_OVERVIEW_zh.md)。
+研究主线约束见[VR-TriRef 研究主线](docs/RESEARCH_CORE_LINE_zh.md)。研究动机、论文主线、当前多模态流程和逐指代 Point@100 口径见[动态第一人称 VR 交互中的多模态指代理解](docs/VR_REFERRING_GROUNDING_OVERVIEW_zh.md)。
 
 当前 100 条开发录制上效果最好的方法为 `region_anchor`，自身目标命中 149/280（53.21%）。流程与结果、消融及复现入口见[目标区域与 gaze 热图的配对实验](docs/SEMANTIC_REGION_OVERLAP_20261202_zh.md)。该数字来自开发集，不代表五场景总体性能。
 
