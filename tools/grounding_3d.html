@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VR-TriRef · 3D grounding</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f3f5f5;color:#182d39;margin:0;font:15px/1.5 Inter,Arial,"Microsoft YaHei",sans-serif}
+main{max-width:1150px;margin:auto;padding:24px}
+header,.row,.tabs,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{border-bottom:1px solid #cfd8dc;padding-bottom:16px}
+b{font-size:19px;letter-spacing:-.5px}
+h1{font-size:clamp(20px,2.5vw,29px);line-height:1.25;letter-spacing:-.6px;margin:22px 0 14px}
+select,button{background:white;color:inherit;font:inherit;cursor:pointer;border:1px solid #c7d1d5;border-radius:7px;padding:7px 12px}
+button[aria-pressed=true]{background:#184c52;color:white;border-color:#184c52}
+button:hover,select:hover{border-color:#228d83}
+.views{display:grid;grid-template-columns: 1fr 1fr;gap:16px;margin:18px 0}
+article{min-width:0;border:1px solid #d8e0e2;border-radius:12px;background:white;overflow:hidden}
+.row{padding:12px 16px;min-height:56px}
+canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:crosshair}
+#space{background:#112433;cursor:grab}
+.mono,output{font:14px/1.5 "IBM Plex Mono",monospace}
+small{font-size:13px;color:#516572}
+i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 5px;background:#10bda9}
+i.gt{background:#f49a30}i.hit{background:#8298b1}
+.stats{display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:16px}
+output{display:block;margin-top:6px;font-size:15px;font-weight:bold}
+@media(max-width:780px){main{padding:12px}.views{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}output{font-size:12px}.row{padding:10px}}
+</style>
+<main>
+<header><b>VR-TriRef　/　3D 指代定位</b>
+<div class="controls"><select id="event" aria-label="录制"></select>
+<select id="mode" aria-label="深度来源"><option value="nearest">邻近交点深度</option><option value="estimated">单目深度 + 交点定尺度</option></select></div></header>
+<h1></h1><div class="tabs"></div>
+<div class="views">
+<article><div class="row"><strong>选中帧</strong><span class="mono" id="frame"></span></div>
+<canvas id="rgb" width="900" height="900"></canvas>
+<div class="row"><small id="help"></small><button id="reset">恢复原预测</button></div></article>
+<article><div class="row"><strong>世界坐标</strong>
+<small><i></i>预测　<i class="gt"></i>GT　<i class="hit"></i>注视交点</small></div>
+<canvas id="space" width="900" height="900"></canvas>
+<div class="row"><small>拖动旋转，滚轮缩放</small><button id="home">重置视角</button></div></article>
+</div>
+<div class="stats">
+<div><small>预测 XYZ</small><output id="xyz"></output></div>
+<div><small>GT XYZ</small><output id="gt"></output></div>
+<div><small>距离误差</small><output id="error"></output></div>
+<div><small>相对误差</small><output id="relative"></output></div>
+</div>
+<p><small>坐标和距离采用 Unity 世界单位。相对误差为预测点与 GT 的距离除以相机到 GT 的距离。连线从相机出发，虚线表示预测与 GT 之间的误差。</small></p>
+</main>
+<script>
+const recordings = __RECORDINGS__;
+const el = id => document.getElementById(id);
+const rgb = el('rgb'), space = el('space');
+const teal = '#23ead0', orange = '#ffb347';
+const diff = (a,b) => a.map((x,i) => x-b[i]);
+const distance = (a,b) => Math.hypot(...diff(a,b));
+const format = v => v ? v.map(x=>x.toFixed(3)).join('   ') : '—';
+let item, image, point, uv, yaw, pitch, zoom, moving;
+
+function dot(ctx, xy, color, radius, outline=true) {
+  ctx.beginPath();
+  ctx.arc(...xy,radius,0,Math.PI*2);
+  ctx.fillStyle=color;
+  ctx.fill();
+  if(outline) {
+    ctx.lineWidth=3;
+    ctx.strokeStyle='#08151e';
+    ctx.stroke();
+  }
+}
+function drawRGB() {
+  const ctx=rgb.getContext('2d');
+  if(!image.complete || !image.naturalWidth) return;
+  ctx.drawImage(image,0,0,900,900);
+  const xy = a => a.map(x=>x*900);
+  if(item.hitUV) dot(ctx,xy(item.hitUV),orange,14);
+  dot(ctx,xy(uv),teal,10);
+}
+function drawSpace() {
+  const ctx=space.getContext('2d');
+  ctx.clearRect(0,0,900,900);
+  const origin=item.origin;
+  const length=Math.max(distance(point,origin),item.gt ? distance(item.gt,origin) : 0,.001);
+  const center=origin.map((v,i)=>v+((point[i]+(item.gt||point)[i])/2-v)*.5);
+  const scale=620*zoom/length;
+  function screen(p) {
+    const [x,y,z]=diff(p,center);
+    const horizontal=x*Math.cos(yaw)-z*Math.sin(yaw);
+    const depth=x*Math.sin(yaw)+z*Math.cos(yaw);
+    return [450+scale*horizontal,450-scale*(y*Math.cos(pitch)+depth*Math.sin(pitch))];
+  }
+  function line(a,b,color,width=1,dashed=false) {
+    ctx.beginPath();
+    ctx.moveTo(...screen(a));
+    ctx.lineTo(...screen(b));
+    ctx.strokeStyle=color;
+    ctx.lineWidth=width;
+    ctx.setLineDash(dashed ? [10,8] : []);
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+  const grid=(x,z)=>[center[0]+x*length/10,origin[1],center[2]+z*length/10];
+  for(let j=-14;j<=14;j++) {
+    line(grid(j,-14),grid(j,14),'#254051');
+    line(grid(-14,j),grid(14,j),'#254051');
+  }
+  for(const h of item.hits) dot(ctx,screen(h.xyz),'#8da5c299',5,false);
+  if(item.gt) {
+    line(origin,item.gt,orange,2);
+    line(point,item.gt,'white',3,true);
+    dot(ctx,screen(item.gt),orange,14);
+  }
+  line(origin,point,teal,4);
+  dot(ctx,screen(point),teal,11);
+  dot(ctx,screen(origin),'white',9);
+  const [x,y]=screen(origin);
+  ctx.fillStyle='white';
+  ctx.font='22px monospace';
+  ctx.fillText('Camera',x+15,y+29);
+  const spacing=length/10;
+  ctx.fillText('Grid  '+spacing.toPrecision(3)+' u',24,860);
+}
+function update() {
+  el('xyz').value=format(point);
+  el('gt').value=format(item.gt);
+  const error=item.gt ? distance(point,item.gt) : null;
+  el('error').value=item.gt ? error.toFixed(3) : '—';
+  el('relative').value=item.gt ? (100*error/distance(item.origin,item.gt)).toFixed(1)+'%' : '—';
+  drawRGB();
+  drawSpace();
+}
+function reset() {
+  uv=item.uv;
+  point=item[el('mode').value];
+  el('help').textContent=el('mode').value==='nearest' ? '点击画面可重新计算 3D 坐标' : '显示预计算的单目深度预测';
+  update();
+}
+function home() {
+  yaw=.87; pitch=.62; zoom=1;
+  drawSpace();
+}
+function selectItem(index) {
+  item=recordings[el('event').selectedIndex].items[index];
+  document.querySelectorAll('.tabs button').forEach((b,i)=>b.setAttribute('aria-pressed', i===index));
+  el('mode').options[1].disabled=!item.estimated;
+  if(!item.estimated) el('mode').value='nearest';
+  el('frame').textContent=item.pid+'  /  '+item.time.toFixed(2)+' s';
+  image=new Image();
+  image.onload=drawRGB;
+  image.src=item.image;
+  yaw=.87; pitch=.62; zoom=1;
+  reset();
+}
+function selectEvent() {
+  const event=recordings[el('event').selectedIndex];
+  document.querySelector('h1').textContent=event.instruction;
+  const tabs=document.querySelector('.tabs');
+  tabs.replaceChildren();
+  event.items.forEach((entry,index)=>{
+    const button=document.createElement('button');
+    button.textContent=entry.phrase;
+    button.onclick=()=>selectItem(index);
+    tabs.append(button);
+  });
+  selectItem(0);
+}
+rgb.onclick=e=>{
+  if(el('mode').value!=='nearest') return;
+  const rect=rgb.getBoundingClientRect();
+  uv=[(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height];
+  const hit=item.hits.reduce((a,b)=>distance(a.uv,uv)<=distance(b.uv,uv) ? a : b);
+  const [f,r,d]=item.basis;
+  point=item.origin.map((x,i)=>x+hit.z*(f[i]+r[i]*(uv[0]-.5)+d[i]*(uv[1]-.5)));
+  el('help').textContent='手动选点 · 邻近交点 Z = '+hit.z.toFixed(3);
+  update();
+};
+space.onpointerdown=e=>{
+  moving=[e.clientX,e.clientY];
+  space.setPointerCapture(e.pointerId);
+};
+space.onlostpointercapture=()=>moving=null;
+space.onpointermove=e=>{
+  if(!moving) return;
+  yaw+=(e.clientX-moving[0])*.01;
+  pitch=Math.min(1.55,Math.max(-1.55,pitch+(e.clientY-moving[1])*.01));
+  moving=[e.clientX,e.clientY];
+  drawSpace();
+};
+space.onwheel=e=>{
+  e.preventDefault();
+  zoom=Math.min(5,Math.max(.15,zoom*Math.exp(-e.deltaY*.001)));
+  drawSpace();
+};
+recordings.forEach(row=>el('event').add(new Option(row.key,row.key)));
+el('event').onchange=selectEvent;
+el('mode').onchange=reset;
+el('reset').onclick=reset;
+el('home').onclick=home;
+selectEvent();
+</script>
+</html>

@@ -169,3 +169,43 @@ ASR 粗时间范围 + mention-specific gaze 片段
 5. **主表只保留能回答主线的问题。** 首先报告逐指代自身目标 Point@100、整条指令全对率和按困难类型分层结果，再报告集合 F1。时间窗内选择率和时间—空间联合命中作为辅助证据，不把没有精确人工时间标签表述成模型的时间失败。
 
 当前暂不把 SAM、视觉 token 加权、部件粒度修正和额外区域路由作为主方法。它们可以作为后续消融，只有在 mention-specific 多帧机制已经显示稳定收益后才进入主实验。
+
+## 从逐指代二维定位延伸到三维世界点（2026-12-15）
+
+沿用每个指代的选中帧和二维落点。预测端只接收落点、帧相机、录制中的注视交点或深度图，输出连续 Unity 世界坐标。评价端按原映射读取该指代自身的 GT 锚点。长期目标是比较 SAM 等小模型与几何算法替代多模态大模型的效果，沿用同一组 2D 和 3D 指标。
+
+### 深度来源
+
+- 默认路径将本条录制全部有效的世界注视交点投影到选中相机，使用归一化画面中距预测点最近的交点的相机前向深度 Z。原二维像素决定射线，深度决定沿射线的距离。跨帧复用交点假设场景表面稳定，遮挡或相邻物体可能使深度取错。
+- 单目路径使用选中 RGB 的 Depth Anything V2 Small 相对逆深度。以交点 Z 乘以交点处逆深度得到尺度样本，按像素邻近度、逆深度相似度和时间距离取加权中位数，再除以预测点的逆深度。2,868 次输出中 28 次回退到邻近交点，其中 24 次进入评价。
+- 若有与 RGB 对齐、单位与世界一致的前向深度图，可用 `--depth-dir` 指定以 `事件名/帧号.npy` 存放的二维数组。取点时使用 3×3 邻域正有限值的中位数。交互示例使用上述两条含注视交点的路径。
+
+### 评价
+
+五场景各 200 条、同一批 region_anchor 选帧和落点。全部 2,868 个表达输出 XYZ，其中 2,244 个有对应 GT，另有 589 个待映射、35 个按原规则排除。GT 为目标参考点，表面交点与参考点可能存在固有距离。距离采用 Unity 世界单位。相对误差为预测与 GT 间欧氏距离除以相机到 GT 的欧氏距离。以下阈值用于此次诊断。
+
+| 深度来源 | 三维距离中位数 | 相对误差中位数 | 相对误差 ≤10% | 相对误差 ≤20% |
+| --- | ---: | ---: | ---: | ---: |
+| 邻近交点 | 3.823 | 24.40% | 497/2244 | 999/2244 |
+| 单目估计与稀疏定尺度 | 4.275 | 27.44% | 329/2244 | 890/2244 |
+| 邻近交点，限 Point@100 命中 | 1.778 | 10.90% | 497/1121 | 875/1121 |
+
+固定当前二维射线，在评价时将 GT 正交投影到前向半射线，计算任意深度能达到的最小相对误差。20% 阈值下有 1,393/2,244 个指代几何可达，其中 394 个尚可通过调整深度挽回。其余 851 个需要同时检查选帧、落点、相机标定与 GT 对应关系。这个几何上限仅供误差归因。
+
+2026-12-16 用户确认 scene4_room1 的 blanket 与 rug 共用点锚，person 锚应位于胸部坐标 (-1.559, 1.137, -5.428)。相同 1,000 条冻结预测重评分后，自身目标 Point@100 为 1,121/2,244（49.96%），集合 F1 为 50.17%。场景数据当前只有点锚，没有可核验的目标网格或表面标注。因此同时报告轴向误差、横向误差、视线角度和锚点半径敏感性曲线，暂不将点容差称为表面准确率。勘误细节见本地记录 ../../experiments/vr_triref_3d_20261215/gt_corrections.md。实现、完整 3D 指标与复现命令见 [VR_TRIREF_3D_GROUNDING_PROGRESS_20261216_zh.md](VR_TRIREF_3D_GROUNDING_PROGRESS_20261216_zh.md)。
+
+### 在当前工作区复现
+
+从 `/workspace/usr3` 运行。以下命令会在指定输出目录生成 `predictions.json`、`details.csv`、`metrics.json` 和可离线打开的 `demo.html`。去掉预测命令中的 `--model` 即运行默认的邻近交点算法。可为预测命令添加 `--event scene2_176` 单条运行。
+
+```bash
+export PYTHONPATH=MultiAgent_repo
+py=./miniconda3/envs/trimodal/bin/python
+run=experiments/region_anchor_five_scenes_1000_20261210
+dest=experiments/vr_triref_3d_replay
+$py -m tools.lift_grounding_3d --root "$run" --out "$dest" --model models/Depth-Anything-V2-Small-hf
+$py -m tools.evaluate_grounding_3d --root "$run" --out "$dest" \
+  --mentions "$run/evaluation_gt_20261214/mentions.csv" \
+  --anchors experiments/vr_triref_release_check/candidate/anchors.csv
+$py -m tools.demo_grounding_3d --root "$run" --out "$dest"
+```
